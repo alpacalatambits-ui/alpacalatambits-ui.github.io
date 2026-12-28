@@ -1,5 +1,5 @@
 {
- "actualizado": "27-12-2026 a las 23:15",
+ "actualizado": "27-12-2026 a las 23:17",
  "columnas": [
   {
    "c": "chile",
@@ -237,16 +237,6 @@
    "autor": ""
   },
   {
-   "seccion": "Columna de opinión",
-   "c": "cultura",
-   "titulo": "[Crítica] «Obra reunida»: La psicología de contradicciones de Jane Bowles",
-   "url": "https://www.cineyliteratura.cl/critica-obra-reunida-la-psicologia-de-contradicciones-de-jane-bowles/",
-   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/Jane-Bowles-4.jpg",
-   "medio": "Cine y Literatura",
-   "medios": 1,
-   "autor": "Cine y Literatura"
-  },
-  {
    "seccion": "Literatura latinoamericana",
    "c": "cultura",
    "titulo": "‘Madame Borges’, la samurai que dedicó su vida al genio argentino y murió sin testamento",
@@ -259,10 +249,20 @@
   {
    "seccion": "Lanzamiento",
    "c": "cultura",
-   "titulo": "INJUV presenta libro de la 11ª Encuesta Nacional de Juventud",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFJVZ3pEUUxaZm0tQnRGcHQxTmhFNWhxV25JcVJEOXFPeWRwb1RUbFFpUkp4RU51UlgtcU9vUlBJZWhkTzBSYTRjRFdSQVhOYmdjVTlMLWdZMU1LUmJHTjVINGNGT2dpNVJFODJUUnNrcWVnRU4xRldSZ2hVWlppR1BOVzc4cTVKREVJRFFFYVFRejE0dFVrc3I0T3NuSm8?oc=5",
+   "titulo": "Isabel Allende: premio Planeta 2026 por su nueva novela",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalVFUUx2bnlUUnNjZ2VrUzk4ak41d0NfdHJzeTZMUF9VOWlKV3I3S2hKYlkwZlNXSFhHVnVScmhzaGI3cXJNcTd0a0JmQnZLYlhKR3pUblcyNkFKZXFnVXFCaFFhY0dsU1FDWGhVMFJlc1YyOXdkZ0JEUWFxM2RGUUhqNlk5T2QtSUpqWC00N05jVmNQX2FOVDk0ZTB4cnhpM1dZWW1MYw?oc=5",
    "foto": "",
-   "medio": "Diario El Heraldo · Linares Chile",
+   "medio": "Enfoque Digital TV",
+   "medios": 1,
+   "autor": ""
+  },
+  {
+   "seccion": "Literatura",
+   "c": "cultura",
+   "titulo": "[Ensayo] Leer poesía con la IA: un experimento",
+   "url": "https://www.cineyliteratura.cl/ensayo-leer-poesia-con-la-ia-un-experimento/",
+   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/wilde-3-scaled-e1798230478344.jpg",
+   "medio": "Cine y Literatura",
    "medios": 1,
    "autor": ""
   },
