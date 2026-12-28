@@ -1,5 +1,5 @@
 {
- "actualizado": "27-12-2026 a las 23:05",
+ "actualizado": "27-12-2026 a las 23:07",
  "columnas": [
   {
    "c": "chile",
@@ -39,11 +39,11 @@
   {
    "seccion": "Chile",
    "c": "chile",
-   "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
-   "url": "https://www.latercera.com/politica/noticia/propuesta-de-boric-para-contener-emergencia-del-mapocho-abre-nuevas-divisiones-entre-oficialismo-y-oposicion/",
-   "foto": "https://www.latercera.com/resizer/v2/SNFG4PRJFREUJLBXBWMD2MKYZM.jpeg?auth=9b2bfce08502cffeaaa8ac46fc8d1337c85df733e9c4dee9f282fcff2e36b017&smart=true&width=4000&height=2667",
+   "titulo": "Clint Eastwood: mi película favorita de una leyenda mundial",
+   "url": "https://www.latercera.com/culto/noticia/clint-eastwood-mi-pelicula-favorita-de-una-leyenda-mundial/",
+   "foto": "https://www.latercera.com/resizer/v2/5UWOXYOWLRF33FNCBKMV7OWIEI.jpg?auth=44c6fcbcdd0bd32e359d5ff91ce9d613ce580bcfc8ce2190d0e328d9f74689fb&smart=true&width=1400&height=933",
    "medio": "La Tercera",
-   "medios": 2
+   "medios": 3
   },
   {
    "seccion": "Chile",
@@ -61,7 +61,7 @@
    "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
    "foto": "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a",
    "medio": "El País",
-   "medios": 4
+   "medios": 5
   },
   {
    "seccion": "Latinoamérica",
@@ -80,6 +80,33 @@
    "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd50/live/169f1040-0119-11f2-a460-354617f065bd.jpg",
    "medio": "BBC Mundo",
    "medios": 3
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
+   "url": "https://www.dw.com/es/trump-dice-que-no-firmará-ley-de-control-de-chips-que-rechaza-china/a-80302350?maca=spa-rss-sp-all-1122-rdf",
+   "foto": "",
+   "medio": "DW",
+   "medios": 2
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
+   "medio": "BBC Mundo",
+   "medios": 2
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "EE.UU. moviliza a Florida helicópteros Black Hawk de la unidad que participó en la captura de Maduro",
+   "url": "https://www.latercera.com/mundo/noticia/eeuu-moviliza-a-florida-helicopteros-black-hawk-de-la-unidad-que-participo-en-la-captura-de-maduro/",
+   "foto": "https://www.latercera.com/resizer/v2/WX22OBOHCRGIHAZJHKGJEUAOTE.jpg?auth=04c74d5470c771c467b0e0e992c3b38d51dfec302b85374b62b5097778ab36dd&smart=true&width=4248&height=2632",
+   "medio": "La Tercera",
+   "medios": 1
   },
   {
    "seccion": "Europa",
@@ -111,6 +138,15 @@
   {
    "seccion": "Claves del mundo",
    "c": "mundo",
+   "titulo": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
+   "url": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39fe/live/cb7837d0-006f-11f2-8c52-1f671fce5fb5.jpg",
+   "medio": "BBC Mundo",
+   "medios": 3
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
    "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
    "url": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351?maca=spa-rss-sp-all-1122-rdf",
    "foto": "https://static.dw.com/image/80299696_6.jpg",
@@ -127,22 +163,13 @@
    "medios": 2
   },
   {
-   "seccion": "Claves del mundo",
-   "c": "mundo",
-   "titulo": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
-   "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
-   "medio": "BBC Mundo",
-   "medios": 2
-  },
-  {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "Con Clint Eastwood y un puñado de pesetas por Madrid",
-   "url": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/YD3BTCSHFRA6VCP6J55I3NYSFI.jpg?auth=1a3fce227f2b3170eaed0652bd083b72dc2f61d33fcbe12279d553e8b93ace69",
-   "medio": "El País",
-   "medios": 3
+   "titulo": "El chico de Ipanema: un relato de Jaime Bayly",
+   "url": "https://www.latercera.com/culto/noticia/el-chico-de-ipanema-un-relato-de-jaime-bayly/",
+   "foto": "https://www.latercera.com/resizer/v2/OVPPHX3L6BBOBP3QSPF2E4R3UE.jpg?auth=f6dbe44664d1f27e0a510c6a98198714d5cec6ed5c7d27b333e9b788b300624d&smart=true&width=800&height=530",
+   "medio": "La Tercera Culto",
+   "medios": 2
   },
   {
    "seccion": "Cultura",
@@ -156,11 +183,11 @@
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
-   "url": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/YHQDNR2NQNN7GCZJRO4TYBNAWY.jpg?auth=f3022dc2da6c628d5313d822e663b377e5a558d6219b47a93bfbf9cd9dc23bef",
-   "medio": "El País",
-   "medios": 1
+   "titulo": "En imágenes: del vaquero solitario al antihéroe legendario, Clint Eastwood en diez papeles clave",
+   "url": "https://www.france24.com/es/cultura/20261223-en-im%C3%A1genes-del-vaquero-solitario-al-antih%C3%A9roe-legendario-clint-eastwood-en-diez-papeles-clave",
+   "foto": "https://s.france24.com/media/display/05c5607e-febe-11f1-b06c-216aed18483f/w:1024/p:16x9/1-Josey-Wales-1976-AFP.jpg",
+   "medio": "France 24",
+   "medios": 2
   },
   {
    "seccion": "IA y educación",
@@ -192,19 +219,19 @@
   {
    "seccion": "Literatura",
    "c": "cultura",
-   "titulo": "Los mejores libros de fotografía de 2026",
-   "url": "https://elpais.com/babelia/2026-12-24/los-mejores-libros-de-fotografia-de-2026.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/XQQFLHTCGZBSDK6PXMUJQQB4FA.jpg?auth=4974614e10d8bdb639e86e9b043af581014e2ee5000d0a5ffee481d47de030fd",
-   "medio": "El País Babelia",
-   "medios": 2
-  },
-  {
-   "seccion": "Literatura",
-   "c": "cultura",
    "titulo": "Alba Muñoz, escritora: “Muchos hombres quieren hijos, lo que no quieren es criarlos”",
    "url": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html",
    "foto": "https://imagenes.elpais.com/resizer/v2/O2G2BJCD5BFU3JBA23VI6VJW4M.jpg?auth=c6004dd0e34cbfa27975fb492dc48b9fa9af24d754bf53c4a8b2c9242afe04b6",
    "medio": "El País",
+   "medios": 1
+  },
+  {
+   "seccion": "Literatura",
+   "c": "cultura",
+   "titulo": "Adiós al ‘Trampantojo’ de Max",
+   "url": "https://elpais.com/babelia/2026-12-26/adios-al-trampantojo-de-max.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/CA5QDWHXABEY7GLRYKAWZRGY34.jpg?auth=0ad088c7910265c2770da5b30f3a5cb8a320022b15b4799883a15d081198b6bb",
+   "medio": "El País Babelia",
    "medios": 1
   },
   {
@@ -223,6 +250,15 @@
    "url": "https://elpais.com/cultura/2026-12-26/amar-y-sobrevivir-en-el-colapso-la-literatura-surcoreana-ante-las-situaciones-limite.html",
    "foto": "https://imagenes.elpais.com/resizer/v2/KD6PY4PITBBCFCUTMPOEQ7STRM.jpg?auth=8571f095964c99be6453e1edd6c3b114c9c3d99b6359c68b32b9067b45dde9a4",
    "medio": "El País",
+   "medios": 1
+  },
+  {
+   "seccion": "Literatura",
+   "c": "cultura",
+   "titulo": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
+   "url": "https://elpais.com/babelia/2026-12-26/el-nuevo-canon-del-reina-sofia-40-obras-para-los-40-anos-del-museo.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/VXQDTUS3YZBMBC642CC7XZO4F4.jpg?auth=7c3ea8c383d597eb586505c0047a9bca3a0ec5ff37616e8a874dde8fac93b98e",
+   "medio": "El País Babelia",
    "medios": 1
   },
   {
