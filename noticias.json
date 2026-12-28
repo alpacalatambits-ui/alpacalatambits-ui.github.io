@@ -1,5 +1,5 @@
 {
- "actualizado": "27-12-2026 a las 23:09",
+ "actualizado": "27-12-2026 a las 23:15",
  "columnas": [
   {
    "c": "chile",
@@ -20,10 +20,10 @@
   {
    "c": "chile",
    "medio": "The Clinic",
-   "titulo": "Cuando las emergencias lo cambian todo",
-   "autor": "Luis Cordero",
-   "url": "https://www.theclinic.cl/2026/12/27/columna-de-luis-cordero-cuando-las-emergencias-lo-cambian-todo/",
-   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838628-whatsapp-image-2026-12-24-at-12-08-11-pm.jpg"
+   "titulo": "Lo que todavía resiste",
+   "autor": "Pablo Zeballos",
+   "url": "https://www.theclinic.cl/2026/12/27/columna-de-pablo-zeballos-lo-que-todavia-resiste/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838454-whatsapp-image-2026-12-24-at-2-35-24-pm.jpg"
   }
  ],
  "noticias": [
@@ -138,15 +138,6 @@
   {
    "seccion": "Claves del mundo",
    "c": "mundo",
-   "titulo": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
-   "url": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39fe/live/cb7837d0-006f-11f2-8c52-1f671fce5fb5.jpg",
-   "medio": "BBC Mundo",
-   "medios": 3
-  },
-  {
-   "seccion": "Claves del mundo",
-   "c": "mundo",
    "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
    "url": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351?maca=spa-rss-sp-all-1122-rdf",
    "foto": "https://static.dw.com/image/80299696_6.jpg",
@@ -163,6 +154,15 @@
    "medios": 2
   },
   {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
+   "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
+   "medio": "BBC Mundo",
+   "medios": 2
+  },
+  {
    "seccion": "Cultura",
    "c": "cultura",
    "titulo": "Con Clint Eastwood y un puñado de pesetas por Madrid",
@@ -174,20 +174,20 @@
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
-   "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
-   "foto": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-   "medio": "France 24",
+   "titulo": "Las mejores series y películas de 2026 en Chile y el mundo",
+   "url": "https://www.latercera.com/culto/noticia/las-mejores-series-y-peliculas-de-2026-en-chile-y-el-mundo/",
+   "foto": "https://www.latercera.com/resizer/v2/SMFP7D5JIBBEVAJNJUPLEEZI2I.jpg?auth=41d8bc86f9dd4af34a713eacf349794d0097169676ca27053afa7ba134d6fe3c&smart=true&width=1400&height=933",
+   "medio": "La Tercera Culto",
    "medios": 2
   },
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
-   "url": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/YHQDNR2NQNN7GCZJRO4TYBNAWY.jpg?auth=f3022dc2da6c628d5313d822e663b377e5a558d6219b47a93bfbf9cd9dc23bef",
-   "medio": "El País",
-   "medios": 1
+   "titulo": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
+   "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
+   "foto": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
+   "medio": "France 24",
+   "medios": 2
   },
   {
    "seccion": "IA y educación",
@@ -217,58 +217,64 @@
    "medios": 1
   },
   {
-   "seccion": "Literatura",
+   "seccion": "Literatura chilena",
    "c": "cultura",
-   "titulo": "Alba Muñoz, escritora: “Muchos hombres quieren hijos, lo que no quieren es criarlos”",
-   "url": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/O2G2BJCD5BFU3JBA23VI6VJW4M.jpg?auth=c6004dd0e34cbfa27975fb492dc48b9fa9af24d754bf53c4a8b2c9242afe04b6",
+   "titulo": "‘El museo de la Bruma’, un catálogo del genocidio indígena, de la acogida de nazis y de las dictaduras en Chile y Argentina",
+   "url": "https://elpais.com/babelia/2026-12-26/el-museo-de-la-bruma-un-catalogo-del-genocidio-indigena-de-la-acogida-de-nazis-y-de-las-dictaduras-en-chile-y-argentina.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/KQXDIOVP2NGLRLAGG6TAFSIZ24.jpg?auth=f43df647fbe096c9ebd53593b5a26d5d6a376d4a151daa5679d12f232a4ebea8",
    "medio": "El País",
-   "medios": 1
+   "medios": 1,
+   "autor": ""
   },
   {
-   "seccion": "Literatura",
+   "seccion": "Literatura chilena",
    "c": "cultura",
-   "titulo": "Adiós al ‘Trampantojo’ de Max",
-   "url": "https://elpais.com/babelia/2026-12-26/adios-al-trampantojo-de-max.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/CA5QDWHXABEY7GLRYKAWZRGY34.jpg?auth=0ad088c7910265c2770da5b30f3a5cb8a320022b15b4799883a15d081198b6bb",
-   "medio": "El País Babelia",
-   "medios": 1
+   "titulo": "[Crónica] «Marcada»: Una fotografía aérea de Santiago de Chile",
+   "url": "https://www.cineyliteratura.cl/cronica-marcada-una-novela-entre-novelas/",
+   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/Marcada-1-scaled.jpg",
+   "medio": "Cine y Literatura",
+   "medios": 1,
+   "autor": ""
   },
   {
-   "seccion": "Literatura",
+   "seccion": "Columna de opinión",
    "c": "cultura",
-   "titulo": "Elmer Mendoza, escritor: “Yo siempre evito que la realidad me condicione”",
-   "url": "https://elpais.com/babelia/2026-12-26/elmer-mendoza-escritor-yo-siempre-evito-que-la-realidad-me-condicione.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/VLAWQMSCKFBX7DT3SSHCQT6QXQ.jpg?auth=6fc02c7e72cb1071c3ef62fb548f471513dbc3dc847f66964bbe0fbe5e9b4db1",
+   "titulo": "[Crítica] «Obra reunida»: La psicología de contradicciones de Jane Bowles",
+   "url": "https://www.cineyliteratura.cl/critica-obra-reunida-la-psicologia-de-contradicciones-de-jane-bowles/",
+   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/Jane-Bowles-4.jpg",
+   "medio": "Cine y Literatura",
+   "medios": 1,
+   "autor": "Cine y Literatura"
+  },
+  {
+   "seccion": "Literatura latinoamericana",
+   "c": "cultura",
+   "titulo": "‘Madame Borges’, la samurai que dedicó su vida al genio argentino y murió sin testamento",
+   "url": "https://elpais.com/argentina/2026-12-27/madame-borges-la-samurai-que-dedico-su-vida-al-genio-argentino-y-murio-sin-testamento.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/XEST7FKRURHG3LJTIXCNX6HIPY.jpg?auth=9a9fae1f9535ab47c09578c3e273e1b95a3e1610e07e31d483ac0f467884e7dc",
    "medio": "El País",
-   "medios": 1
+   "medios": 1,
+   "autor": ""
+  },
+  {
+   "seccion": "Lanzamiento",
+   "c": "cultura",
+   "titulo": "INJUV presenta libro de la 11ª Encuesta Nacional de Juventud",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFJVZ3pEUUxaZm0tQnRGcHQxTmhFNWhxV25JcVJEOXFPeWRwb1RUbFFpUkp4RU51UlgtcU9vUlBJZWhkTzBSYTRjRFdSQVhOYmdjVTlMLWdZMU1LUmJHTjVINGNGT2dpNVJFODJUUnNrcWVnRU4xRldSZ2hVWlppR1BOVzc4cTVKREVJRFFFYVFRejE0dFVrc3I0T3NuSm8?oc=5",
+   "foto": "",
+   "medio": "Diario El Heraldo · Linares Chile",
+   "medios": 1,
+   "autor": ""
   },
   {
    "seccion": "Literatura",
    "c": "cultura",
-   "titulo": "Amar y sobrevivir en el colapso: la literatura surcoreana ante las situaciones límite",
-   "url": "https://elpais.com/cultura/2026-12-26/amar-y-sobrevivir-en-el-colapso-la-literatura-surcoreana-ante-las-situaciones-limite.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/KD6PY4PITBBCFCUTMPOEQ7STRM.jpg?auth=8571f095964c99be6453e1edd6c3b114c9c3d99b6359c68b32b9067b45dde9a4",
-   "medio": "El País",
-   "medios": 1
-  },
-  {
-   "seccion": "Literatura",
-   "c": "cultura",
-   "titulo": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
-   "url": "https://elpais.com/babelia/2026-12-26/el-nuevo-canon-del-reina-sofia-40-obras-para-los-40-anos-del-museo.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/VXQDTUS3YZBMBC642CC7XZO4F4.jpg?auth=7c3ea8c383d597eb586505c0047a9bca3a0ec5ff37616e8a874dde8fac93b98e",
-   "medio": "El País Babelia",
-   "medios": 1
-  },
-  {
-   "seccion": "Literatura",
-   "c": "cultura",
-   "titulo": "Los siete libros de la semana: una novela odiada por los nazis y dos museos inventados, la pinacoteca ideal de Rafael Argullol y la galería del horror de Galo Ghigliotto",
-   "url": "https://elpais.com/babelia/2026-12-26/los-siete-libros-de-la-semana-una-novela-odiada-por-los-nazis-y-dos-museos-inventados-la-pinacoteca-ideal-de-rafael-argullol-y-la-galeria-del-horror-de-galo-ghigliotto.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/VLGU42TPGJCMRP3TPGIOH2HTU4.jpg?auth=8842172badcaf3b3738eafe6a1fe9a4a51e64bbd4cd2878b8d8f2877b5eee7a9",
-   "medio": "El País Babelia",
-   "medios": 1
+   "titulo": "Pilar Asuero: “Los escritores somos muy ladrones”",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTU9uaFRWU1h3SndQaTU5aGFCR2hnMzRhUDZ6dDZ6Zy1LUGtjVERxanlwR2pRU3AwQ1VhZ25VWFNDOFZGcU5QMlNvSThDclZrWnNEWVllZFNIZnIzVDU0cWo1TmFudWpkU2R0RlV3eGhqTkpEbzRqUzUzMVZkWWZyRXJwd1ZmaGc4QXpRM1AwVkNiM2g3bTRRUA?oc=5",
+   "foto": "",
+   "medio": "El Mostrador",
+   "medios": 1,
+   "autor": ""
   }
  ]
 }
