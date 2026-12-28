@@ -96,10 +96,10 @@ jobs:
           SECCIONES = [
               ("Chile", "chile", 48, [("CIPER", "https://www.ciperchile.cl/feed/"), ("The Clinic", "https://www.theclinic.cl/feed/"), ("El Desconcierto", "https://eldesconcierto.cl/feed"), ("El Mostrador", "https://www.elmostrador.cl/feed/"), ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml")]),
               ("Latinoam\u00e9rica", "mundo", 48, [("BBC Mundo", "https://feeds.bbci.co.uk/mundo/america_latina/rss.xml"), ("France 24", "https://www.france24.com/es/am%C3%A9rica-latina/rss"), ("El Pa\u00eds", PAIS % "america")]),
-              ("Estados Unidos", "mundo", 48, [("France 24", "https://www.france24.com/es/ee-uu-y-canad%C3%A1/rss"), ("El Pa\u00eds", PAIS % "estados-unidos")]),
+              ("Estados Unidos", "mundo", 48, [("BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"), ("DW", "https://rss.dw.com/rdf/rss-sp-all"), ("El Pa\u00eds", PAIS % "internacional"), ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml")]),
               ("Europa", "mundo", 48, [("France 24", "https://www.france24.com/es/europa/rss"), ("DW", "https://rss.dw.com/rdf/rss-sp-eu"), ("Euronews", "https://es.euronews.com/rss")]),
               ("Claves del mundo", "mundo", 48, [("BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"), ("DW", "https://rss.dw.com/rdf/rss-sp-all"), ("El Pa\u00eds", PAIS % "internacional")]),
-              ("Cultura", "cultura", 168, [("El Pa\u00eds", PAIS % "cultura"), ("France 24", "https://www.france24.com/es/cultura/rss"), ("CIPER", "https://www.ciperchile.cl/tag/cultura/feed/")]),
+              ("Cultura", "cultura", 168, [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("El Pa\u00eds", PAIS % "cultura"), ("France 24", "https://www.france24.com/es/cultura/rss"), ("CIPER", "https://www.ciperchile.cl/tag/cultura/feed/")]),
               ("IA y educaci\u00f3n", "cultura", 168, [("The Conversation", "https://theconversation.com/es/articles.atom"), ("El Pa\u00eds", PAIS % "educacion"), ("El Pa\u00eds", PAIS % "tecnologia"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("El Mostrador", "https://www.elmostrador.cl/feed/"), ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml")]),
               ("Literatura", "cultura", 168, [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("El Mostrador", "https://www.elmostrador.cl/cultura/feed/"), ("El Pa\u00eds Babelia", PAIS % "babelia"), ("El Pa\u00eds", PAIS % "cultura"), ("The Clinic", "https://www.theclinic.cl/feed/"), ("El Desconcierto", "https://eldesconcierto.cl/feed")]),
           ]
@@ -127,7 +127,9 @@ jobs:
               if sec == "IA y educaci\u00f3n":
                   items = [i for i in items if re.search(r"\bIA\b|(?i:inteligencia artificial|chatgpt|educaci|escuela|colegio|docente|profesor|estudiante|aula)", i["titulo"])]
               if sec == "Literatura":
-                  items = [i for i in items if re.search(r"libro|novela|poes|poema|poeta|escritor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa", i["titulo"], re.I)]
+                  items = [i for i in items if i["medio"] == "El Pa\u00eds Babelia" or re.search(r"libro|novel|poes|poema|poeta|escrit|escrib|autor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa", i["titulo"], re.I)]
+              if sec == "Estados Unidos":
+                  items = [i for i in items if re.search(r"EE\.? ?UU|Estados Unidos|Trump|Washington|estadounidense|Casa Blanca", i["titulo"])]
               datos[sec] = items
 
           TODO = [i for v in datos.values() for i in v]
@@ -140,7 +142,7 @@ jobs:
               for i in sorted(datos[sec], key=lambda x: (x["medios"], x["f"]), reverse=True):
                   if len(elegidas) == (6 if sec == "Literatura" else 3):
                       break
-                  if por_medio.get(i["medio"], 0) >= (3 if sec == "Literatura" else 2):
+                  if por_medio.get(i["medio"], 0) >= (4 if sec == "Literatura" else 2):
                       continue
                   if any(i["url"] == p["url"] or parecido(i["titulo"], p["titulo"]) for p in puestas):
                       continue
