@@ -121,7 +121,7 @@ jobs:
                   except Exception as e:
                       print("FALLA", sec, medio, e)
               if sec == "Chile":
-                  items = [i for i in items if not re.search(r"/(mundo|internacional)/", i["url"])]
+                  items = [i for i in items if not re.search(r"/(mundo|internacional|culto)/", i["url"])]
               if sec == "Latinoam\u00e9rica":
                   items = [i for i in items if re.search(r"am[\u00e9e]rica latina|latinoam|argentin|boliv|brasil|colombi|cuba|ecuador|m[\u00e9e]xic|paraguay|per[\u00fau]|uruguay|venezuel|guatemal|hondur|salvador|nicaragua|costa rica|panam|dominican|hait", i["titulo"], re.I)]
               if sec == "IA y educaci\u00f3n":
