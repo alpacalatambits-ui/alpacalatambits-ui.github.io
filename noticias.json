@@ -1,5 +1,5 @@
 {
- "actualizado": "27-12-2026 a las 23:17",
+ "actualizado": "27-12-2026 a las 23:19",
  "columnas": [
   {
    "c": "chile",
@@ -237,6 +237,16 @@
    "autor": ""
   },
   {
+   "seccion": "Columna de opinión",
+   "c": "cultura",
+   "titulo": "[Crítica] «Martín Rivas»: Teatro chileno de primer nivel artístico",
+   "url": "https://www.cineyliteratura.cl/critica-martin-rivas-teatro-chileno-de-primer-nivel-artistico/",
+   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/Martin-Rivas-4-Foto_A.-Diaz-scaled.jpg",
+   "medio": "Cine y Literatura",
+   "medios": 1,
+   "autor": ""
+  },
+  {
    "seccion": "Literatura latinoamericana",
    "c": "cultura",
    "titulo": "‘Madame Borges’, la samurai que dedicó su vida al genio argentino y murió sin testamento",
@@ -253,16 +263,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalVFUUx2bnlUUnNjZ2VrUzk4ak41d0NfdHJzeTZMUF9VOWlKV3I3S2hKYlkwZlNXSFhHVnVScmhzaGI3cXJNcTd0a0JmQnZLYlhKR3pUblcyNkFKZXFnVXFCaFFhY0dsU1FDWGhVMFJlc1YyOXdkZ0JEUWFxM2RGUUhqNlk5T2QtSUpqWC00N05jVmNQX2FOVDk0ZTB4cnhpM1dZWW1MYw?oc=5",
    "foto": "",
    "medio": "Enfoque Digital TV",
-   "medios": 1,
-   "autor": ""
-  },
-  {
-   "seccion": "Literatura",
-   "c": "cultura",
-   "titulo": "[Ensayo] Leer poesía con la IA: un experimento",
-   "url": "https://www.cineyliteratura.cl/ensayo-leer-poesia-con-la-ia-un-experimento/",
-   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/wilde-3-scaled-e1798230478344.jpg",
-   "medio": "Cine y Literatura",
    "medios": 1,
    "autor": ""
   },
