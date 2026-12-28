@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi portada del domingo</title>
+<meta name="claude:search" content="Portada de noticias a color, parecida a un lector RSS o página de inicio. Muestra el clima de Santiago y titulares de Chile y el mundo del 27 de diciembre de 2026 con enlaces a medios. Permite filtrar por sección.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--tx:#1f1f1f;--mu:#666;--bd:#e3e1dc}
+@media (prefers-color-scheme:dark){:root{--bg:#171717;--card:#232323;--tx:#eee;--mu:#aaa;--bd:#383838}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px}
+</style>
+</head>
+<body>
+<main>
+<style>
+h1{font-size:26px;margin:0}.sub{color:var(--mu);margin:0 0 16px;font-size:14px}
+.w{background:#FAC775;color:#412402;border-radius:18px;padding:20px;margin-bottom:16px}
+.now{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px}.now i{font-size:48px}.now b{font-size:46px;line-height:1}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.d{background:rgba(255,255,255,.6);border-radius:10px;text-align:center;padding:8px 2px;font-size:13px}.d b{display:block;font-size:20px}
+.w a{color:inherit}
+</style>
+<style>
+main{max-width:1100px}
+.hero{position:relative;border-radius:24px;overflow:hidden;height:460px;margin-bottom:16px;color:#fff;background:#3b4a7a}
+.hero svg,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(10,12,30,.65))}
+.hi{position:absolute;left:24px;bottom:60px;right:24px;pointer-events:none;text-shadow:0 1px 6px #000}.hi form{pointer-events:auto;text-shadow:none}
+.hi .clock{font-size:64px;font-weight:300;line-height:1}
+.hi h1{font-size:22px;margin:4px 0 12px;font-weight:500}
+.hi form{display:flex;max-width:520px;background:rgba(255,255,255,.94);border-radius:999px;padding:4px 6px 4px 18px}
+.hi input{flex:1;min-width:0;border:0;background:transparent;font:inherit;color:#222;outline-offset:2px}
+.hi form a,.hi form button{border:0;background:#3b4a7a;color:#fff;border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer}
+.pick{position:absolute;right:10px;top:10px;font-size:13px;background:rgba(0,0,0,.5);color:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;z-index:2}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick:focus-within{outline:2px solid #fff}
+.top{position:relative;height:150px!important;overflow:hidden}
+.top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+article{transition:transform .15s}article:hover{transform:translateY(-3px)}
+.sub{margin-top:-4px}
+</style>
+<header class="hero" data-k="hero">
+<iframe src="https://www.youtube.com/embed/_Nrt155MExU?autoplay=1&mute=1" title="Cámara en vivo de Santiago" allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+<div class="hi"><div class="clock" id="clock"></div><h1 id="hola">Hola</h1>
+<form id="q" role="search"><input id="qi" aria-label="Buscar en Google" placeholder="Buscar en la web"><a id="go" href="https://www.google.com/" target="_blank" rel="noopener" style="text-decoration:none">Buscar</a></form></div>
+</header>
+<p class="sub">Noticias al 27 de diciembre de 2026, cerca de las 22:00. No se actualizan solas. Las fotos que pongas quedan solo en este navegador.</p>
+<section class="w">
+<div class="now"><i class="ti ti-moon-stars" aria-hidden="true"></i><b>23°</b><div>Santiago, despejado<br>Aviso de calor hasta el lunes 28</div></div>
+<div class="days"><div class="d">Lun 28<b>31°</b>mín 16°</div><div class="d">Mar 29<b>29°</b>mín 16°</div><div class="d">Mié 30<b>33°</b>mín 16°</div><div class="d">Jue 31<b>33°</b>mín 17°</div></div>
+<p style="margin:12px 0 0;font-size:14px"><a href="https://www.radioagricultura.cl/noticias/nacional/altas-temperaturas-santiago-34-grados-zona-central_20261225/" target="_blank" rel="noopener">Radio Agricultura: aviso de altas temperaturas</a></p>
+</section>
+<style>
+nav{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+nav button{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 16px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--tx);color:var(--bg)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+article{background:var(--card);border:1px solid var(--bd);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+article[hidden]{display:none}
+.top{height:110px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.in{padding:14px 16px}.in small{color:var(--mu)}.in h2{font-size:18px;line-height:1.3;margin:4px 0 8px}.in p{margin:0 0 10px;font-size:15px}
+.in a{display:block;font-size:14px;color:var(--tx);border-top:1px solid var(--bd);padding:7px 0;text-decoration:none}.in a:hover{text-decoration:underline}
+</style>
+<nav aria-label="Secciones"><button data-f="todo" aria-pressed="true">Todo</button><button data-f="chile" aria-pressed="false">Chile</button><button data-f="mundo" aria-pressed="false">Mundo</button><button data-f="cultura" aria-pressed="false">Patrimonio</button></nav>
+<div class="g">
+<article data-c="chile"><div class="top" style="background:#F5C4B3;color:#4A1B0C"><i class="ti ti-car-crash" aria-hidden="true"></i></div><div class="in"><small>Estación Central</small><h2>Conductor ebrio choca una moto y mueren tres personas</h2><p>Fue en la madrugada de este domingo.</p>
+<a href="https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/27/conductor-en-estado-de-ebriedad-colisiona-a-motocicleta-y-deja-3-fallecidos-en-estacion-central.shtml" target="_blank" rel="noopener">BioBioChile ↗</a>
+<a href="https://www.cooperativa.cl/noticias/pais/policial/accidentes-de-transito/estacion-central-conductor-ebrio-choco-una-motocicleta-y-mato-a-sus/2026-12-27/104142.html" target="_blank" rel="noopener">Cooperativa ↗</a>
+<a href="https://www.chilevision.cl/noticias/nacional/fatal-colision-deja-tres-muertos-en-estacion-central-un-conductor-manejaba-en-estado-de-ebriedad/" target="_blank" rel="noopener">Chilevisión ↗</a></div></article>
+<article data-c="chile"><div class="top" style="background:#F7C1C1;color:#501313"><i class="ti ti-flame" aria-hidden="true"></i></div><div class="in"><small>Quilpué</small><h2>Rebrota incendio forestal en El Retiro</h2><p>Equipos de emergencia se movilizaron al sector.</p>
+<a href="https://www.biobiochile.cl/" target="_blank" rel="noopener">BioBioChile (portada) ↗</a></div></article>
+<article data-c="chile"><div class="top" style="background:#CECBF6;color:#26215C"><i class="ti ti-activity" aria-hidden="true"></i></div><div class="in"><small>Sismos</small><h2>Varios temblores menores durante el día</h2><p>Uno de magnitud 3,5 cerca de Canela Baja.</p>
+<a href="https://www.latercera.com/servicios/noticia/temblor-hoy-domingo-27-de-diciembre-en-chile-consulta-epicentro-y-magnitud/" target="_blank" rel="noopener">La Tercera ↗</a></div></article>
+<article data-c="cultura chile"><div class="top" style="background:#C0DD97;color:#173404"><i class="ti ti-gavel" aria-hidden="true"></i></div><div class="in"><small>Tarapacá</small><h2>Proyecto busca subir sanciones tras daños al Gigante de Tarapacá</h2><p>El caso partió con 14 corredores franceses que entraron al Cerro Unita.</p>
+<a href="https://edicioncero.cl/2026/12/el-tono-del-dia-por-eugenio-ahumada-y-un-completo-recuento-informativo-2/" target="_blank" rel="noopener">Edición Cero, sobre el proyecto ↗</a>
+<a href="https://www.cooperativa.cl/noticias/site/artic/20261202/pags-amp/20261202140123.html" target="_blank" rel="noopener">Cooperativa, sobre la multa ↗</a>
+<a href="https://www.elmostrador.cl/cultura/2026/12/02/fiscalia-ciudadanos-franceses-deberan-pagar-50-millones-por-danos-al-gigante-de-tarapaca/" target="_blank" rel="noopener">El Mostrador ↗</a></div></article>
+<article data-c="mundo"><div class="top" style="background:#B5D4F4;color:#042C53"><i class="ti ti-checkbox" aria-hidden="true"></i></div><div class="in"><small>Serbia</small><h2>Radomir Saicic, candidato estudiantil, se declara ganador</h2><p>Los resultados oficiales aún estaban pendientes.</p>
+<a href="https://es.euronews.com/2026/12/27/el-movimiento-estudiantil-serbio-ganador-candidato" target="_blank" rel="noopener">Euronews ↗</a>
+<a href="https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/" target="_blank" rel="noopener">Infobae ↗</a></div></article>
+<article data-c="mundo"><div class="top" style="background:#D1D1D1;color:#2C2C2C"><i class="ti ti-shield" aria-hidden="true"></i></div><div class="in"><small>Ucrania</small><h2>Rusia ataca Kiev al terminar la tregua navideña</h2><p>El ataque del viernes por la noche dejó un muerto y heridos.</p>
+<a href="https://www.france24.com/es/video/20261226-guerra-en-ucrania-rusia-ataca-kiev-una-hora-despu%C3%A9s-de-que-terminara-la-tregua-navide%C3%B1a" target="_blank" rel="noopener">France 24 ↗</a>
+<a href="https://www.jornada.com.mx/2026/12/27/mundo/018n2mun?partner=rss" target="_blank" rel="noopener">La Jornada ↗</a></div></article>
+<article data-c="mundo"><div class="top" style="background:#FAEEDA;color:#412402"><i class="ti ti-map-pin" aria-hidden="true"></i></div><div class="in"><small>Líbano</small><h2>Israel bombardea el valle de la Bekaa</h2><p>Ataques aéreos en el este del país, según fuentes de seguridad.</p>
+<a href="https://www.usnews.com/news/world" target="_blank" rel="noopener">US News / Reuters (en inglés) ↗</a></div></article>
+<article data-c="mundo"><div class="top" style="background:#9FE1CB;color:#04342C"><i class="ti ti-plane-off" aria-hidden="true"></i></div><div class="in"><small>Estados Unidos</small><h2>Tormenta invernal complica los vuelos de Navidad</h2><p>Cientos de cancelaciones desde el 24 de diciembre.</p>
+<a href="https://es.euronews.com/2026/12/25/una-gran-tormenta-invernal-complica-los-viajes-navidenos-en-eeuu-y-cancela-cientos-de-vuel" target="_blank" rel="noopener">Euronews ↗</a>
+<a href="https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261225-caos-a%C3%A9reo-y-cortes-de-luz-en-ee-uu-por-una-tormenta-invernal-en-plena-navidad" target="_blank" rel="noopener">France 24 ↗</a></div></article>
+<article data-c="cultura mundo"><div class="top" style="background:#F4C0D1;color:#4B1528"><i class="ti ti-pyramid" aria-hidden="true"></i></div><div class="in"><small>Egipto, anunciado el 21 de diciembre</small><h2>Sarcófagos ligados a un hijo de Ramsés II en Saqqara</h2><p>Se atribuyen al príncipe Khaemwaset y a la reina Isetnofret.</p>
+<a href="https://www.t13.cl/noticia/mundo/pozo-funerario-egipto-escondia-sarcofagos-ligados-ramses-ii-25-12-2026" target="_blank" rel="noopener">T13 ↗</a>
+<a href="https://www.elsalvador.com/noticias/internacional/egipto-hallazgo-arqueologico-hijo-ramses-ii-saqqara/1309859/2026/" target="_blank" rel="noopener">elsalvador.com ↗</a></div></article>
+</div>
+</main>
+<script>
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+const f=b.dataset.f;
+document.querySelectorAll('article').forEach(a=>a.hidden=f!=='todo'&&!a.dataset.c.split(' ').includes(f));
+}));
+</script>
+
+<script>
+function tick(){const d=new Date();document.getElementById('clock').textContent=d.toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'});const h=d.getHours();document.getElementById('hola').textContent=(h<6?'Buenas noches':h<12?'Buenos días':h<20?'Buenas tardes':'Buenas noches')}
+tick();setInterval(tick,10000);
+const qi=document.getElementById('qi'),go=document.getElementById('go');
+qi.addEventListener('input',()=>go.href=qi.value?'https://www.google.com/search?q='+encodeURIComponent(qi.value):'https://www.google.com/');
+document.getElementById('q').addEventListener('submit',e=>{e.preventDefault();go.click()});
+function setImg(box,src){let i=box.querySelector('img');if(!i){i=document.createElement('img');i.alt='';box.insertBefore(i,box.querySelector('.shade')||box.querySelector('.pick'))}i.src=src}
+document.querySelectorAll('.top').forEach((box,n)=>{
+const key='foto-'+(box.dataset.k||box.parentElement.querySelector('small').textContent);
+const l=document.createElement('label');l.className='pick';l.textContent='Poner foto';
+const f=document.createElement('input');f.type='file';f.accept='image/*';l.appendChild(f);box.appendChild(l);
+try{const v=localStorage.getItem(key);if(v)setImg(box,v)}catch(e){}
+f.addEventListener('change',()=>{const file=f.files[0];if(!file)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,600/im.width),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);const u=c.toDataURL('image/jpeg',.8);setImg(box,u);try{localStorage.setItem(key,u)}catch(e){}};im.src=r.result};r.readAsDataURL(file)});
+});
+</script>
+</body>
+</html>
