@@ -72,12 +72,14 @@ jobs:
                           u = c.get("url") or ""
                           if u.startswith("https://") and not re.search(r"\.(mp3|mp4|m4a)", u):
                               img = u
+                  d = " ".join((c.text or "") for c in it.iter() if nombre(c) in ("description", "category"))
+                  au = next((c.text for c in it.iter() if nombre(c) == "creator" and c.text), "")
                   if not t or not link or not link.startswith("http"):
                       continue
                   if f and (AHORA - f).total_seconds() > horas * 3600:
                       continue
                   link = link.replace("http://", "https://")
-                  out.append({"titulo": t, "url": link, "foto": img or "", "medio": medio, "f": f or AHORA})
+                  out.append({"titulo": t, "d": d[:600], "autor": au, "url": link, "foto": img or "", "medio": medio, "f": f or AHORA})
               return out
 
           VACIAS = set("para como pero sobre entre desde hasta este esta estos estas tras ante segun contra durante donde cuando quien sera seran esta estan tiene tienen hace nuevo nueva anos dias chile chileno chilena gobierno presidente pais mundo video fotos vivo".split())
@@ -101,7 +103,6 @@ jobs:
               ("Claves del mundo", "mundo", 48, [("BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"), ("DW", "https://rss.dw.com/rdf/rss-sp-all"), ("El Pa\u00eds", PAIS % "internacional")]),
               ("Cultura", "cultura", 168, [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("El Pa\u00eds", PAIS % "cultura"), ("France 24", "https://www.france24.com/es/cultura/rss"), ("CIPER", "https://www.ciperchile.cl/tag/cultura/feed/")]),
               ("IA y educaci\u00f3n", "cultura", 168, [("The Conversation", "https://theconversation.com/es/articles.atom"), ("El Pa\u00eds", PAIS % "educacion"), ("El Pa\u00eds", PAIS % "tecnologia"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("El Mostrador", "https://www.elmostrador.cl/feed/"), ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml")]),
-              ("Literatura", "cultura", 168, [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("El Mostrador", "https://www.elmostrador.cl/cultura/feed/"), ("El Pa\u00eds Babelia", PAIS % "babelia"), ("El Pa\u00eds", PAIS % "cultura"), ("The Clinic", "https://www.theclinic.cl/feed/"), ("El Desconcierto", "https://eldesconcierto.cl/feed")]),
           ]
 
           try:
@@ -126,8 +127,6 @@ jobs:
                   items = [i for i in items if re.search(r"am[\u00e9e]rica latina|latinoam|argentin|boliv|brasil|colombi|cuba|ecuador|m[\u00e9e]xic|paraguay|per[\u00fau]|uruguay|venezuel|guatemal|hondur|salvador|nicaragua|costa rica|panam|dominican|hait", i["titulo"], re.I)]
               if sec == "IA y educaci\u00f3n":
                   items = [i for i in items if re.search(r"\bIA\b|(?i:inteligencia artificial|chatgpt|educaci|escuela|colegio|docente|profesor|estudiante|aula)", i["titulo"])]
-              if sec == "Literatura":
-                  items = [i for i in items if i["medio"] == "El Pa\u00eds Babelia" or re.search(r"libro|novel|poes|poema|poeta|escrit|escrib|autor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa", i["titulo"], re.I)]
               if sec == "Estados Unidos":
                   items = [i for i in items if re.search(r"EE\.? ?UU|Estados Unidos|Trump|Washington|estadounidense|Casa Blanca", i["titulo"])]
               datos[sec] = items
@@ -157,6 +156,73 @@ jobs:
               if not elegidas:
                   elegidas = [n for n in ANTES.get("noticias", []) if n.get("seccion") == sec]
               noticias += elegidas
+
+          CHILE = r"chilen|\bChile\b|Neruda|Mistral|Bolaño|Zambra|Lemebel|Nona Fern|Eltit|Zurita|Parra|Meruane|Trabucco|Donoso|Allende"
+          LATAM = r"latinoam|argentin|mexican|México|colombian|Colombia|peruan|Perú|cuban|uruguay|brasile|venezolan|boliv|ecuator|paraguay|Borges|Cortázar|García Márquez|Bioy|Rulfo|Lispector|Vallejo|Bayly|García Robayo"
+          LIBRO = r"libro|novel|poes|poema|poeta|escrit|autor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa|ensayo"
+          LANZA = r"lanz|publica|presenta|nuevo libro|nueva novela|novedad|llega a librer|reedit"
+          G = "https://news.google.com/rss/search?hl=es-419&gl=CL&ceid=CL:es-419&q="
+          FUENTES = [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("Cine y Literatura", "https://www.cineyliteratura.cl/feed/"), ("El País", PAIS % "babelia"), ("El País", PAIS % "cultura"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("G", G + "literatura+chilena+when:7d"), ("G", G + "lanzamiento+libro+Chile+when:14d"), ("G", G + "columna+opinion+teatro+chileno+when:14d")]
+          pool = []
+          for medio, url in FUENTES:
+              try:
+                  got = feed(url, medio, 336)
+                  if medio == "G":
+                      for i in got:
+                          i["titulo"], _, fuente = i["titulo"].rpartition(" - ")
+                          i["medio"], i["d"], i["google"] = fuente, "", True
+                      got = [i for i in got if i["titulo"]]
+                  print("OK literatura", medio, len(got))
+                  pool += got
+              except Exception as e:
+                  print("FALLA literatura", medio, e)
+          pool.sort(key=lambda i: (not i.get("google"), i["f"]), reverse=True)
+
+          def hay(patron, texto):
+              return re.search(patron, texto, re.I) is not None
+
+          def todo(i):
+              return i["titulo"] + " " + i["d"]
+
+          def de_chile(i):
+              consulta = i.get("google") and hay(CHILE, i["titulo"])
+              return hay(CHILE, todo(i)) and (consulta or hay(LIBRO, todo(i)))
+
+          def es_columna(i):
+              firma = hay(r"^\[(crítica|ensayo|opinión)\]|columna", i["titulo"])
+              return firma and (hay(r"teatro|teatral", todo(i)) or (hay(CHILE, todo(i)) and hay(LIBRO, todo(i))))
+
+          CUPOS = [
+              ("Literatura chilena", de_chile),
+              ("Literatura chilena", de_chile),
+              ("Columna de opinión", es_columna),
+              ("Literatura latinoamericana", lambda i: hay(LATAM, todo(i)) and hay(LIBRO, todo(i)) and not hay(CHILE, i["titulo"])),
+              ("Lanzamiento", lambda i: hay(LANZA, i["titulo"]) and hay(LIBRO, i["titulo"])),
+              ("Literatura", lambda i: hay(LIBRO, i["titulo"])),
+          ]
+          usados = {}
+
+          def poner(nombre_cupo, sirve):
+              for i in pool:
+                  if usados.get(i["medio"], 0) >= 2 or not sirve(i):
+                      continue
+                  if any(i["url"] == p["url"] or parecido(i["titulo"], p["titulo"]) for p in puestas):
+                      continue
+                  if not i["foto"] and not i.get("google"):
+                      try:
+                          i["foto"] = meta(page(i["url"]), "og:image")
+                      except Exception:
+                          pass
+                  usados[i["medio"]] = usados.get(i["medio"], 0) + 1
+                  puestas.append(i)
+                  noticias.append({"seccion": nombre_cupo, "c": "cultura", "titulo": i["titulo"], "url": i["url"], "foto": i["foto"], "medio": i["medio"], "medios": 1, "autor": i["autor"] if nombre_cupo == "Columna de opinión" else ""})
+                  return True
+              print("CUPO VACIO", nombre_cupo)
+              return False
+
+          vacios = sum(not poner(n, s) for n, s in CUPOS)
+          for _ in range(vacios):
+              poner("Literatura", CUPOS[-1][1])
 
           def columna(medio, indice, base, patron, orden):
               links = set(re.findall(patron, page(indice)))
