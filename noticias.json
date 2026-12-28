@@ -1,5 +1,5 @@
 {
- "actualizado": "27-12-2026 a las 23:19",
+ "actualizado": "28-12-2026 a las 08:08",
  "columnas": [
   {
    "c": "chile",
@@ -30,18 +30,18 @@
   {
    "seccion": "Chile",
    "c": "chile",
-   "titulo": "De la cita fallida a las compensaciones: la semana de reuniones entre Mas y Anglo American por la crisis en Los Bronces",
-   "url": "https://www.latercera.com/nacional/noticia/de-la-cita-fallida-a-las-compensaciones-la-semana-de-reuniones-entre-mas-y-anglo-american-por-la-crisis-en-los-bronces/",
-   "foto": "https://www.latercera.com/resizer/v2/MIUHJO2MJJBUXF36I7DNONQDVI.jpeg?auth=aeba7fa8e7654aba2f3b0e2d88e82076b758eccc8a148e0786a208c8ca6cd370&smart=true&width=4000&height=2667",
+   "titulo": "Acciones mundiales y futuros de Wall Street caen tras ataque de Estados Unidos contra Cuba",
+   "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-ataque-de-estados-unidos-contra-cuba/",
+   "foto": "https://www.latercera.com/resizer/v2/PJ3XY6KI6IG54P4N33VH6M5HPA.jpg?auth=f2a09b34c6e048c5bff6be423b166e8bc358c3bc48f9633b173e95ed35289439&smart=true&width=5511&height=3674",
    "medio": "La Tercera",
-   "medios": 3
+   "medios": 5
   },
   {
    "seccion": "Chile",
    "c": "chile",
-   "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
-   "url": "https://www.latercera.com/politica/noticia/propuesta-de-boric-para-contener-emergencia-del-mapocho-abre-nuevas-divisiones-entre-oficialismo-y-oposicion/",
-   "foto": "https://www.latercera.com/resizer/v2/SNFG4PRJFREUJLBXBWMD2MKYZM.jpeg?auth=9b2bfce08502cffeaaa8ac46fc8d1337c85df733e9c4dee9f282fcff2e36b017&smart=true&width=4000&height=2667",
+   "titulo": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo",
+   "url": "https://www.latercera.com/nacional/noticia/el-responsable-tiene-nombre-y-apellido-kast-vuelve-a-responsabilizar-a-anglo-american-por-crisis-del-mapocho-y-defiende-respuesta-del-ejecutivo/",
+   "foto": "https://www.latercera.com/resizer/v2/TT2T6YUMHBCBBD5DDFBJ62TLVI.jpg?auth=8b57d56c0cc475df00698e18e6396e31255f97a5c6f32459800e24a51fdcd3ba&smart=true&width=1280&height=854",
    "medio": "La Tercera",
    "medios": 2
   },
@@ -57,109 +57,109 @@
   {
    "seccion": "Latinoamérica",
    "c": "mundo",
-   "titulo": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
-   "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/YSHCTROY6FDEBOY4ADFSNQCO4E.jpg?auth=edddeb5aeb4598d09678d1db39f3b304cc9e366614103587cffada4f29388b3a",
-   "medio": "El País",
+   "titulo": "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar en La Habana",
+   "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75c/live/d15dc7f0-029a-11f2-83aa-1be806eb3ef7.jpg",
+   "medio": "BBC Mundo",
    "medios": 5
   },
   {
    "seccion": "Latinoamérica",
    "c": "mundo",
-   "titulo": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
-   "foto": "https://s.france24.com/media/display/d2e203f4-01a3-11f2-ac47-c96e65c7c051/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
-   "medio": "France 24",
-   "medios": 3
+   "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
+   "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/153e/live/4290b4e0-0247-11f2-bbe6-b9c16e1f1995.jpg",
+   "medio": "BBC Mundo",
+   "medios": 4
   },
   {
    "seccion": "Latinoamérica",
    "c": "mundo",
-   "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-   "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd50/live/169f1040-0119-11f2-a460-354617f065bd.jpg",
-   "medio": "BBC Mundo",
+   "titulo": "\"La oportunidad de liberar a Cuba\": Trump ahonda la tensión por una posible intervención en la isla",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla",
+   "foto": "https://s.france24.com/media/display/d146d8d0-0261-11f2-ab13-93f4f5b28d02/w:1024/p:16x9/88d73a8224506b20b8b24f3d6f0435255577918d.jpg",
+   "medio": "France 24",
    "medios": 3
   },
   {
    "seccion": "Estados Unidos",
    "c": "mundo",
-   "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
-   "url": "https://www.dw.com/es/trump-dice-que-no-firmará-ley-de-control-de-chips-que-rechaza-china/a-80302350?maca=spa-rss-sp-all-1122-rdf",
-   "foto": "",
-   "medio": "DW",
-   "medios": 2
-  },
-  {
-   "seccion": "Estados Unidos",
-   "c": "mundo",
-   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
-   "medio": "BBC Mundo",
-   "medios": 2
-  },
-  {
-   "seccion": "Estados Unidos",
-   "c": "mundo",
-   "titulo": "EE.UU. moviliza a Florida helicópteros Black Hawk de la unidad que participó en la captura de Maduro",
-   "url": "https://www.latercera.com/mundo/noticia/eeuu-moviliza-a-florida-helicopteros-black-hawk-de-la-unidad-que-participo-en-la-captura-de-maduro/",
-   "foto": "https://www.latercera.com/resizer/v2/WX22OBOHCRGIHAZJHKGJEUAOTE.jpg?auth=04c74d5470c771c467b0e0e992c3b38d51dfec302b85374b62b5097778ab36dd&smart=true&width=4248&height=2632",
+   "titulo": "Trump dice que no firmará el proyecto de ley de exportación de chips, pero permitirá que entre en vigor",
+   "url": "https://www.latercera.com/mundo/noticia/trump-dice-que-no-firmara-el-proyecto-de-ley-de-exportacion-de-chips-pero-permitira-que-entre-en-vigor/",
+   "foto": "https://www.latercera.com/resizer/v2/SN6RVYMXONHLLNKAKNBEPOEZCE.jpeg?auth=13fb64303ea2f4ee7aab7f79fa91f4e6a0a95a9cf5bbbc5172c95a63c1aec37b&smart=true&width=2931&height=1852",
    "medio": "La Tercera",
-   "medios": 1
+   "medios": 4
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
+   "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560?maca=spa-rss-sp-all-1122-rdf",
+   "foto": "https://static.dw.com/image/79299498_6.jpg",
+   "medio": "DW",
+   "medios": 3
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "Ministerio de Comunicaciones de Cuba ante ataque de EE.UU.: “Esta agresión viola el derecho internacional”",
+   "url": "https://www.latercera.com/mundo/noticia/ministerio-de-comunicaciones-de-cuba-ante-ataque-de-eeuu-esta-agresion-viola-el-derecho-internacional/",
+   "foto": "https://www.latercera.com/resizer/v2/XHBTTPF6ABAMZKBEYQSDJK32MM.png?auth=f9a91fcb5450e70240c49b6792486e0f0841d8e8e6c22a591f3b1d50a913ce53&smart=true&width=2262&height=1514",
+   "medio": "La Tercera",
+   "medios": 2
   },
   {
    "seccion": "Europa",
    "c": "mundo",
-   "titulo": "Israel acaba con la vida de Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
-   "url": "https://es.euronews.com/2026/12/27/israel-acaba-con-la-vida-de-bilal-abu-issa-jefe-del-estado-mayor-de-hezbola",
-   "foto": "https://images.euronews.com/articles/stories/10/04/94/52/1200x675_cmsv2_5cb38eec-b299-5cfb-9df1-47da56e94fc9-10049452.jpg",
+   "titulo": "Radomir Saičić, candidato del movimiento estudiantil, arrasa en las elecciones presidenciales de Serbia",
+   "url": "https://es.euronews.com/2026/12/27/el-movimiento-estudiantil-serbio-ganador-candidato",
+   "foto": "https://images.euronews.com/articles/stories/10/04/99/13/1200x675_cmsv2_57427fb1-acb5-508e-a8e0-2bb30cdb20bf-10049913.jpg",
    "medio": "Euronews",
    "medios": 3
   },
   {
    "seccion": "Europa",
    "c": "mundo",
-   "titulo": "El candidato de los estudiantes arrasa en las presidenciales de Serbia, según primeras proyecciones",
-   "url": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n",
-   "foto": "https://s.france24.com/media/display/576205c2-0233-11f2-91e3-dda51d11c6f2/w:1024/p:16x9/2026-12-27T201102Z-1588242736-RC2KGPABRDIO-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg",
+   "titulo": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
+   "url": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
+   "foto": "https://images.euronews.com/articles/stories/10/04/97/23/1200x675_cmsv2_247b2b63-83be-5320-a89f-aeaed591c9f5-10049723.jpg",
+   "medio": "Euronews",
+   "medios": 3
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
+   "url": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
+   "foto": "https://s.france24.com/media/display/ef1ae1a0-0165-11f2-838b-dda51d11c6f2/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg",
    "medio": "France 24",
    "medios": 2
   },
   {
-   "seccion": "Europa",
+   "seccion": "Claves del mundo",
    "c": "mundo",
-   "titulo": "El dron ruso caído en el sureste de Polonia contenía una ojiva militar",
-   "url": "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
-   "foto": "https://images.euronews.com/articles/stories/10/04/94/83/1200x675_cmsv2_db684c9e-53df-522a-bd71-c15ccdeaff32-10049483.jpg",
-   "medio": "Euronews",
+   "titulo": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+   "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/LQMYOG27RNOPNI5H5EUIUD7UD4.jpg?auth=61fbbbf089eab6e96489e7915096e1e5f6b9e998f7bf5a192fa70e2fd5b4ec53",
+   "medio": "El País",
+   "medios": 3
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "Al menos 11 desaparecidos tras el colapso de un edificio residencial en Leverkusen",
+   "url": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/LGGKFDMLOFKDXK5LAHMC556FYQ.jpg?auth=311434d1d651f68085b04912a4f5bb1263758adc51356802581a468d1b484a9d",
+   "medio": "El País",
    "medios": 2
   },
   {
    "seccion": "Claves del mundo",
    "c": "mundo",
-   "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
-   "url": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351?maca=spa-rss-sp-all-1122-rdf",
-   "foto": "https://static.dw.com/image/80299696_6.jpg",
-   "medio": "DW",
-   "medios": 2
-  },
-  {
-   "seccion": "Claves del mundo",
-   "c": "mundo",
-   "titulo": "Al menos 21 muertos en Camerún en estampida previa a un concierto",
-   "url": "https://www.dw.com/es/al-menos-21-muertos-en-camerún-en-estampida-previa-a-un-concierto/a-80301962?maca=spa-rss-sp-all-1122-rdf",
+   "titulo": "Reportan tres explosiones en bastión de Hezbolá en capital de Líbano",
+   "url": "https://www.dw.com/es/reportan-tres-explosiones-en-bastión-de-hezbolá-en-capital-de-líbano/a-80302469?maca=spa-rss-sp-all-1122-rdf",
    "foto": "",
    "medio": "DW",
-   "medios": 2
-  },
-  {
-   "seccion": "Claves del mundo",
-   "c": "mundo",
-   "titulo": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
-   "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
-   "medio": "BBC Mundo",
    "medios": 2
   },
   {
@@ -174,46 +174,46 @@
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "Las mejores series y películas de 2026 en Chile y el mundo",
-   "url": "https://www.latercera.com/culto/noticia/las-mejores-series-y-peliculas-de-2026-en-chile-y-el-mundo/",
-   "foto": "https://www.latercera.com/resizer/v2/SMFP7D5JIBBEVAJNJUPLEEZI2I.jpg?auth=41d8bc86f9dd4af34a713eacf349794d0097169676ca27053afa7ba134d6fe3c&smart=true&width=1400&height=933",
+   "titulo": "Los mejores discos y conciertos de 2026 en Chile y el mundo",
+   "url": "https://www.latercera.com/culto/noticia/los-mejores-discos-y-conciertos-de-2026-en-chile-y-el-mundo/",
+   "foto": "https://www.latercera.com/resizer/v2/EUZB5LIU4ZGWND2KL62ZVVLA4I.png?auth=aefc6c16b0132539bf336102ba82e6fa4ecd1ec4a1368c2e17387a4bd21e9d29&smart=true&width=1800&height=1200",
    "medio": "La Tercera Culto",
    "medios": 2
   },
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
-   "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
-   "foto": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-   "medio": "France 24",
-   "medios": 2
+   "titulo": "El olvidado precedente de 1943: el día que los relaves de mina La Disputada contaminaron al Mapocho",
+   "url": "https://www.latercera.com/culto/noticia/el-olvidado-precedente-de-1943-el-dia-que-los-relaves-de-mina-la-disputada-contaminaron-al-mapocho/",
+   "foto": "https://www.latercera.com/resizer/v2/PFBKUNKXGNADPJ4GR7JBIG264I.jpg?auth=f2a747540939f7a61af3e6afc7c557e5e410fccf18e5ea5089ed3d8bc43e3933&smart=true&width=1800&height=1200",
+   "medio": "La Tercera Culto",
+   "medios": 1
   },
   {
    "seccion": "IA y educación",
    "c": "cultura",
-   "titulo": "Matemáticas e IA: la rebelión contra las máquinas",
-   "url": "https://www.latercera.com/nacional/noticia/matematicas-e-ia-la-rebelion-contra-las-maquinas/",
-   "foto": "https://www.latercera.com/resizer/v2/NYNSUPPG75G4FKAPZDHQC6VMMQ.jpeg?auth=80451dbae9208eeb5385251db778bdb99a54225154b58c14ce74484a2aa8cc7b&smart=true&width=1472&height=1069",
+   "titulo": "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?",
+   "url": "https://www.latercera.com/lt-board/noticia/podria-la-inteligencia-artificial-convertirse-en-una-amenaza-para-la-humanidad/",
+   "foto": "https://www.latercera.com/resizer/v2/5UVAKH4GIZC6HJW3ST6BNFCSEY.jpg?auth=af40baa10f3f3fc5d4c8ef6dfa2348119e317661ca68c696783d9c21a27aa2b5&smart=true&width=2416&height=1359",
    "medio": "La Tercera",
    "medios": 1
   },
   {
    "seccion": "IA y educación",
    "c": "cultura",
-   "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
-   "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/3GN3CQ2ELFB5LBOQ5BBXWHHHDM.tiff?auth=7fd3305947410701086c26634883fbfa723627d5c6070cf360e0933347667400",
-   "medio": "El País",
+   "titulo": "La visión que le falta a la ley de IA",
+   "url": "https://www.latercera.com/opinion/noticia/la-vision-que-le-falta-a-la-ley-de-ia/",
+   "foto": "https://www.latercera.com/resizer/v2/C7VDL4WKVJBPBJGH7CHDQPKUKM.webp?auth=f33a7f3b14d1518eadf5c0f3cdaf08af7cfad2127f8fa45dd58cdf502096029d&smart=true&width=900&height=600",
+   "medio": "La Tercera",
    "medios": 1
   },
   {
    "seccion": "IA y educación",
    "c": "cultura",
-   "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
-   "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/LP4R577QUFAL3GALU74WGBKYUM.jpg?auth=59eec71dd99c192f224c81d0c0bd3adf7ea0e2df6335ec03ef80def9f999d700",
-   "medio": "El País",
+   "titulo": "La IA en 2027: ¿pincha la burbuja o habrá superinteligencia?",
+   "url": "https://theconversation.com/la-ia-en-2027-pincha-la-burbuja-o-habra-superinteligencia-287095",
+   "foto": "https://images.theconversation.com/files/779867/original/file-20261221-76-gdut4w.jpg?ixlib=rb-4.1.1&rect=0%2C780%2C8256%2C4128&q=45&auto=format&w=1356&h=668&fit=crop",
+   "medio": "The Conversation",
    "medios": 1
   },
   {
@@ -229,9 +229,9 @@
   {
    "seccion": "Literatura chilena",
    "c": "cultura",
-   "titulo": "[Crónica] «Marcada»: Una fotografía aérea de Santiago de Chile",
-   "url": "https://www.cineyliteratura.cl/cronica-marcada-una-novela-entre-novelas/",
-   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/Marcada-1-scaled.jpg",
+   "titulo": "[Crónica] «Disparates»: Que mis actos hablen por mí",
+   "url": "https://www.cineyliteratura.cl/cronica-disparates-que-mis-actos-hablen-por-mi/",
+   "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/victor-ilich-ruiz.jpg",
    "medio": "Cine y Literatura",
    "medios": 1,
    "autor": ""
@@ -249,9 +249,9 @@
   {
    "seccion": "Literatura latinoamericana",
    "c": "cultura",
-   "titulo": "‘Madame Borges’, la samurai que dedicó su vida al genio argentino y murió sin testamento",
-   "url": "https://elpais.com/argentina/2026-12-27/madame-borges-la-samurai-que-dedico-su-vida-al-genio-argentino-y-murio-sin-testamento.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/XEST7FKRURHG3LJTIXCNX6HIPY.jpg?auth=9a9fae1f9535ab47c09578c3e273e1b95a3e1610e07e31d483ac0f467884e7dc",
+   "titulo": "Raúl Tola, autor de ‘El peso del aire’: “Perú nació jodido”",
+   "url": "https://elpais.com/cultura/2026-12-24/raul-tola-autor-de-el-peso-del-aire-peru-nacio-jodido.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/MZCZPWQWOZDIXPRDCAALJVAEYE.jpg?auth=93135281cfaac21e114f50de5c9bdc4f9f9eccdd0fe2279e89474ebdc80dfe15",
    "medio": "El País",
    "medios": 1,
    "autor": ""
@@ -259,20 +259,20 @@
   {
    "seccion": "Lanzamiento",
    "c": "cultura",
-   "titulo": "Isabel Allende: premio Planeta 2026 por su nueva novela",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalVFUUx2bnlUUnNjZ2VrUzk4ak41d0NfdHJzeTZMUF9VOWlKV3I3S2hKYlkwZlNXSFhHVnVScmhzaGI3cXJNcTd0a0JmQnZLYlhKR3pUblcyNkFKZXFnVXFCaFFhY0dsU1FDWGhVMFJlc1YyOXdkZ0JEUWFxM2RGUUhqNlk5T2QtSUpqWC00N05jVmNQX2FOVDk0ZTB4cnhpM1dZWW1MYw?oc=5",
+   "titulo": "“Los Desqueridos”: Paula Gaensly presenta un poemario sobre los padres que no amaron a sus hijas - Pressenza",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa24xelU1eVhjelUweDd0Q1Q2Smo5ZzVUMlhRTjVwTUR1QzF2bHU5T2E0Ny1QYzNONkl2eVJKRi1vMGYzNVJEdklGWTBNZF9hWEJRb1NOdlZ2aEJ4UUJhSkhKVEc0eGFfdTRzZW1SYjZOZXBtcEhsOXNXMFNjLTZ1VEpfUlFyZTRGOTV6VGNxd3JiMGh6anNaQXNlR25mbGdGMDJGN0Etb0ZjYkVTTC03bEJwWC1GWjhZcG5nR3dJT0ZhejFzN2p5X21zWQ?oc=5",
    "foto": "",
-   "medio": "Enfoque Digital TV",
+   "medio": "International Press Agency",
    "medios": 1,
    "autor": ""
   },
   {
    "seccion": "Literatura",
    "c": "cultura",
-   "titulo": "Pilar Asuero: “Los escritores somos muy ladrones”",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTU9uaFRWU1h3SndQaTU5aGFCR2hnMzRhUDZ6dDZ6Zy1LUGtjVERxanlwR2pRU3AwQ1VhZ25VWFNDOFZGcU5QMlNvSThDclZrWnNEWVllZFNIZnIzVDU0cWo1TmFudWpkU2R0RlV3eGhqTkpEbzRqUzUzMVZkWWZyRXJwd1ZmaGc4QXpRM1AwVkNiM2g3bTRRUA?oc=5",
+   "titulo": "INJUV presenta libro de la 11ª Encuesta Nacional de Juventud",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFJVZ3pEUUxaZm0tQnRGcHQxTmhFNWhxV25JcVJEOXFPeWRwb1RUbFFpUkp4RU51UlgtcU9vUlBJZWhkTzBSYTRjRFdSQVhOYmdjVTlMLWdZMU1LUmJHTjVINGNGT2dpNVJFODJUUnNrcWVnRU4xRldSZ2hVWlppR1BOVzc4cTVKREVJRFFFYVFRejE0dFVrc3I0T3NuSm8?oc=5",
    "foto": "",
-   "medio": "El Mostrador",
+   "medio": "Diario El Heraldo · Linares Chile",
    "medios": 1,
    "autor": ""
   }
