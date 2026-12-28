@@ -1,5 +1,5 @@
 {
- "actualizado": "27-12-2026 a las 23:07",
+ "actualizado": "27-12-2026 a las 23:09",
  "columnas": [
   {
    "c": "chile",
@@ -20,10 +20,10 @@
   {
    "c": "chile",
    "medio": "The Clinic",
-   "titulo": "Lo que todavía resiste",
-   "autor": "Pablo Zeballos",
-   "url": "https://www.theclinic.cl/2026/12/27/columna-de-pablo-zeballos-lo-que-todavia-resiste/",
-   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838454-whatsapp-image-2026-12-24-at-2-35-24-pm.jpg"
+   "titulo": "Cuando las emergencias lo cambian todo",
+   "autor": "Luis Cordero",
+   "url": "https://www.theclinic.cl/2026/12/27/columna-de-luis-cordero-cuando-las-emergencias-lo-cambian-todo/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838628-whatsapp-image-2026-12-24-at-12-08-11-pm.jpg"
   }
  ],
  "noticias": [
@@ -39,11 +39,11 @@
   {
    "seccion": "Chile",
    "c": "chile",
-   "titulo": "Clint Eastwood: mi película favorita de una leyenda mundial",
-   "url": "https://www.latercera.com/culto/noticia/clint-eastwood-mi-pelicula-favorita-de-una-leyenda-mundial/",
-   "foto": "https://www.latercera.com/resizer/v2/5UWOXYOWLRF33FNCBKMV7OWIEI.jpg?auth=44c6fcbcdd0bd32e359d5ff91ce9d613ce580bcfc8ce2190d0e328d9f74689fb&smart=true&width=1400&height=933",
+   "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
+   "url": "https://www.latercera.com/politica/noticia/propuesta-de-boric-para-contener-emergencia-del-mapocho-abre-nuevas-divisiones-entre-oficialismo-y-oposicion/",
+   "foto": "https://www.latercera.com/resizer/v2/SNFG4PRJFREUJLBXBWMD2MKYZM.jpeg?auth=9b2bfce08502cffeaaa8ac46fc8d1337c85df733e9c4dee9f282fcff2e36b017&smart=true&width=4000&height=2667",
    "medio": "La Tercera",
-   "medios": 3
+   "medios": 2
   },
   {
    "seccion": "Chile",
@@ -165,11 +165,11 @@
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "El chico de Ipanema: un relato de Jaime Bayly",
-   "url": "https://www.latercera.com/culto/noticia/el-chico-de-ipanema-un-relato-de-jaime-bayly/",
-   "foto": "https://www.latercera.com/resizer/v2/OVPPHX3L6BBOBP3QSPF2E4R3UE.jpg?auth=f6dbe44664d1f27e0a510c6a98198714d5cec6ed5c7d27b333e9b788b300624d&smart=true&width=800&height=530",
-   "medio": "La Tercera Culto",
-   "medios": 2
+   "titulo": "Con Clint Eastwood y un puñado de pesetas por Madrid",
+   "url": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/YD3BTCSHFRA6VCP6J55I3NYSFI.jpg?auth=1a3fce227f2b3170eaed0652bd083b72dc2f61d33fcbe12279d553e8b93ace69",
+   "medio": "El País",
+   "medios": 3
   },
   {
    "seccion": "Cultura",
@@ -183,11 +183,11 @@
   {
    "seccion": "Cultura",
    "c": "cultura",
-   "titulo": "En imágenes: del vaquero solitario al antihéroe legendario, Clint Eastwood en diez papeles clave",
-   "url": "https://www.france24.com/es/cultura/20261223-en-im%C3%A1genes-del-vaquero-solitario-al-antih%C3%A9roe-legendario-clint-eastwood-en-diez-papeles-clave",
-   "foto": "https://s.france24.com/media/display/05c5607e-febe-11f1-b06c-216aed18483f/w:1024/p:16x9/1-Josey-Wales-1976-AFP.jpg",
-   "medio": "France 24",
-   "medios": 2
+   "titulo": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
+   "url": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/YHQDNR2NQNN7GCZJRO4TYBNAWY.jpg?auth=f3022dc2da6c628d5313d822e663b377e5a558d6219b47a93bfbf9cd9dc23bef",
+   "medio": "El País",
+   "medios": 1
   },
   {
    "seccion": "IA y educación",
