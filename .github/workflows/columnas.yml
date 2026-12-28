@@ -100,6 +100,8 @@ jobs:
               ("Europa", "mundo", 48, [("France 24", "https://www.france24.com/es/europa/rss"), ("DW", "https://rss.dw.com/rdf/rss-sp-eu"), ("Euronews", "https://es.euronews.com/rss")]),
               ("Claves del mundo", "mundo", 48, [("BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"), ("DW", "https://rss.dw.com/rdf/rss-sp-all"), ("El Pa\u00eds", PAIS % "internacional")]),
               ("Cultura", "cultura", 168, [("El Pa\u00eds", PAIS % "cultura"), ("France 24", "https://www.france24.com/es/cultura/rss"), ("CIPER", "https://www.ciperchile.cl/tag/cultura/feed/")]),
+              ("IA y educaci\u00f3n", "cultura", 168, [("The Conversation", "https://theconversation.com/es/articles.atom"), ("El Pa\u00eds", PAIS % "educacion"), ("El Pa\u00eds", PAIS % "tecnologia"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("El Mostrador", "https://www.elmostrador.cl/feed/"), ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml")]),
+              ("Literatura", "cultura", 168, [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("El Mostrador", "https://www.elmostrador.cl/cultura/feed/"), ("El Pa\u00eds Babelia", PAIS % "babelia"), ("El Pa\u00eds", PAIS % "cultura"), ("The Clinic", "https://www.theclinic.cl/feed/"), ("El Desconcierto", "https://eldesconcierto.cl/feed")]),
           ]
 
           try:
@@ -122,6 +124,10 @@ jobs:
                   items = [i for i in items if not re.search(r"/(mundo|internacional)/", i["url"])]
               if sec == "Latinoam\u00e9rica":
                   items = [i for i in items if re.search(r"am[\u00e9e]rica latina|latinoam|argentin|boliv|brasil|colombi|cuba|ecuador|m[\u00e9e]xic|paraguay|per[\u00fau]|uruguay|venezuel|guatemal|hondur|salvador|nicaragua|costa rica|panam|dominican|hait", i["titulo"], re.I)]
+              if sec == "IA y educaci\u00f3n":
+                  items = [i for i in items if re.search(r"\bIA\b|(?i:inteligencia artificial|chatgpt|educaci|escuela|colegio|docente|profesor|estudiante|aula)", i["titulo"])]
+              if sec == "Literatura":
+                  items = [i for i in items if re.search(r"libro|novela|poes|poema|poeta|escritor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa", i["titulo"], re.I)]
               datos[sec] = items
 
           TODO = [i for v in datos.values() for i in v]
@@ -132,9 +138,9 @@ jobs:
           for sec, cat, horas, feeds in SECCIONES:
               elegidas, por_medio = [], {}
               for i in sorted(datos[sec], key=lambda x: (x["medios"], x["f"]), reverse=True):
-                  if len(elegidas) == 3:
+                  if len(elegidas) == (6 if sec == "Literatura" else 3):
                       break
-                  if por_medio.get(i["medio"], 0) >= 2:
+                  if por_medio.get(i["medio"], 0) >= (3 if sec == "Literatura" else 2):
                       continue
                   if any(i["url"] == p["url"] or parecido(i["titulo"], p["titulo"]) for p in puestas):
                       continue
