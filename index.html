@@ -147,7 +147,7 @@ if(safe(n.foto)){const img=mk('img','foto');img.referrerPolicy='no-referrer';img
 const inn=mk('div','in');inn.append(mk('small','',kicker),mk('h2','',n.titulo));if(autor)inn.append(mk('p','','Por '+autor));
 const l=mk('a','',n.medio+' ↗');l.href=n.url;l.target='_blank';l.rel='noopener';inn.append(l);a.append(top,inn);return a};
 fetch('https://raw.githubusercontent.com/alpacalatambits-ui/alpacalatambits-ui.github.io/main/noticias.json?t='+Date.now()).then(r=>r.json()).then(d=>{
-const cards=[...d.columnas.filter(n=>safe(n.url)).map(n=>card(n,'Columna de opinión · '+n.medio,n.autor)),...d.noticias.filter(n=>safe(n.url)).map(n=>card(n,n.seccion+' · '+n.medio+(n.medios>1?' · en '+n.medios+' medios':'')))];
+const cards=[...d.columnas.filter(n=>safe(n.url)).map(n=>card(n,'Columna de opinión · '+n.medio,n.autor)),...d.noticias.filter(n=>safe(n.url)).map(n=>card(n,n.seccion+' · '+n.medio+(n.medios>1?' · en '+n.medios+' medios':''),n.autor))];
 if(!cards.length)return;q('.g').replaceChildren(...cards);
 q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana. Cada foto pertenece al medio que se indica en ella.';
 }).catch(()=>{});
