@@ -162,11 +162,11 @@ jobs:
           LIBRO = r"libro|novel|poes|poema|poeta|escrit|autor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa|ensayo"
           LANZA = r"lanz|publica|presenta|nuevo libro|nueva novela|novedad|llega a librer|reedit"
           G = "https://news.google.com/rss/search?hl=es-419&gl=CL&ceid=CL:es-419&q="
-          FUENTES = [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("Cine y Literatura", "https://www.cineyliteratura.cl/feed/"), ("El País", PAIS % "babelia"), ("El País", PAIS % "cultura"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("G", G + "literatura+chilena+when:7d"), ("G", G + "lanzamiento+libro+Chile+when:14d"), ("G", G + "columna+opinion+teatro+chileno+when:14d"), ("G", G + "columna+literatura+chilena+when:14d")]
+          FUENTES = [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("Cine y Literatura", "https://www.cineyliteratura.cl/feed/"), ("Cine y Literatura", "https://www.cineyliteratura.cl/category/teatro/feed/"), ("El País", PAIS % "babelia"), ("El País", PAIS % "cultura"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("G", G + "literatura+chilena+when:7d"), ("G", G + "lanzamiento+libro+Chile+when:14d"), ("G", G + "columna+opinion+teatro+chileno+when:14d"), ("G", G + "columna+literatura+chilena+when:14d")]
           pool = []
           for medio, url in FUENTES:
               try:
-                  got = feed(url, medio, 336)
+                  got = feed(url, medio, 1080 if "category/teatro" in url else 336)
                   if medio == "G":
                       for i in got:
                           i["titulo"], _, fuente = i["titulo"].rpartition(" - ")
