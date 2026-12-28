@@ -1,0 +1,166 @@
+{
+ "actualizado": "27-12-2026 a las 22:50",
+ "columnas": [
+  {
+   "c": "chile",
+   "medio": "CIPER",
+   "titulo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública - CIPER Chile",
+   "autor": "María Paz Aedo",
+   "url": "https://www.ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica/",
+   "foto": "https://www.ciperchile.cl/wp-content/uploads/A_UNO_1789129-scaled.jpg"
+  },
+  {
+   "c": "chile",
+   "medio": "El Desconcierto",
+   "titulo": "Juzgar hasta derrotar",
+   "autor": "Baltasar Garzón",
+   "url": "https://eldesconcierto.cl/opinion/juzgar-derrotar-n5465237",
+   "foto": "https://media.eldesconcierto.cl/p/ea67d21791144874a226975d39b00c30/adjuntos/378/imagenes/100/139/0100139884/1200x675/smart/meo.png"
+  },
+  {
+   "c": "chile",
+   "medio": "The Clinic",
+   "titulo": "Cuando las emergencias lo cambian todo",
+   "autor": "Luis Cordero",
+   "url": "https://www.theclinic.cl/2026/12/27/columna-de-luis-cordero-cuando-las-emergencias-lo-cambian-todo/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838628-whatsapp-image-2026-12-24-at-12-08-11-pm.jpg"
+  }
+ ],
+ "noticias": [
+  {
+   "seccion": "Chile",
+   "c": "chile",
+   "titulo": "Díaz-Canel ante una eventual ofensiva de EE.UU. contra Cuba: “No queremos la guerra, pero no la tememos”",
+   "url": "https://www.latercera.com/mundo/noticia/diaz-canel-ante-una-eventual-ofensiva-de-eeuu-contra-cuba-no-queremos-la-guerra-pero-no-la-tememos/",
+   "foto": "https://www.latercera.com/resizer/v2/OZI2K3RXQJD4FAZZ3CZXO6NEPE.jpg?auth=4a2a1b29ac88ad65d2836eb8d30a8bbcea43c3a89b8651ba1e6bfa4b4119df8f&smart=true&width=1920&height=1280",
+   "medio": "La Tercera",
+   "medios": 4
+  },
+  {
+   "seccion": "Chile",
+   "c": "chile",
+   "titulo": "Trump dice que no firmará el proyecto de ley de exportación de chips, pero permitirá que entre en vigor",
+   "url": "https://www.latercera.com/mundo/noticia/trump-dice-que-no-firmara-el-proyecto-de-ley-de-exportacion-de-chips-pero-permitira-que-entre-en-vigor/",
+   "foto": "https://www.latercera.com/resizer/v2/SN6RVYMXONHLLNKAKNBEPOEZCE.jpeg?auth=13fb64303ea2f4ee7aab7f79fa91f4e6a0a95a9cf5bbbc5172c95a63c1aec37b&smart=true&width=2931&height=1852",
+   "medio": "La Tercera",
+   "medios": 3
+  },
+  {
+   "seccion": "Chile",
+   "c": "chile",
+   "titulo": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
+   "url": "https://www.theclinic.cl/2026/12/27/el-plan-del-gobierno-para-abordar-pernoctacion-de-personas-en-situacion-de-calle-en-el-aeropuerto-de-santiago/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838782-whatsapp-image-2026-12-27-at-11-57-17.jpg",
+   "medio": "The Clinic",
+   "medios": 2
+  },
+  {
+   "seccion": "Latinoamérica",
+   "c": "mundo",
+   "titulo": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+   "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/LQMYOG27RNOPNI5H5EUIUD7UD4.jpg?auth=61fbbbf089eab6e96489e7915096e1e5f6b9e998f7bf5a192fa70e2fd5b4ec53",
+   "medio": "El País",
+   "medios": 4
+  },
+  {
+   "seccion": "Latinoamérica",
+   "c": "mundo",
+   "titulo": "\"La oportunidad de liberar Cuba\": Trump ahonda la tensión por una posible intervención en la isla",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla",
+   "foto": "https://s.france24.com/media/display/990327a8-01c6-11f2-990f-c96e65c7c051/w:1024/p:16x9/%D9%83%D9%88%D8%A8%D8%A7.jpg",
+   "medio": "France 24",
+   "medios": 3
+  },
+  {
+   "seccion": "Latinoamérica",
+   "c": "mundo",
+   "titulo": "Estados Unidos moviliza más de 20 aeronaves cerca de Cuba y aumenta la tensión en el Caribe",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
+   "foto": "https://s.france24.com/media/display/d2e203f4-01a3-11f2-ac47-c96e65c7c051/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
+   "medio": "France 24",
+   "medios": 3
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
+   "url": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
+   "foto": "https://images.euronews.com/articles/stories/10/04/97/23/1200x675_cmsv2_247b2b63-83be-5320-a89f-aeaed591c9f5-10049723.jpg",
+   "medio": "Euronews",
+   "medios": 5
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "El dron ruso caído en el sureste de Polonia contenía una ojiva militar",
+   "url": "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
+   "foto": "https://images.euronews.com/articles/stories/10/04/94/83/1200x675_cmsv2_db684c9e-53df-522a-bd71-c15ccdeaff32-10049483.jpg",
+   "medio": "Euronews",
+   "medios": 3
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "El candidato de los estudiantes arrasa en las presidenciales de Serbia, según primeras proyecciones",
+   "url": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n",
+   "foto": "https://s.france24.com/media/display/576205c2-0233-11f2-91e3-dda51d11c6f2/w:1024/p:16x9/2026-12-27T201102Z-1588242736-RC2KGPABRDIO-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg",
+   "medio": "France 24",
+   "medios": 2
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
+   "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ae5/live/4cca36d0-01f6-11f2-aefa-21b6bf996b48.jpg",
+   "medio": "BBC Mundo",
+   "medios": 3
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos",
+   "url": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351?maca=spa-rss-sp-all-1122-rdf",
+   "foto": "https://static.dw.com/image/80299696_6.jpg",
+   "medio": "DW",
+   "medios": 2
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b5e4/live/10442b40-016e-11f2-83aa-1be806eb3ef7.jpg",
+   "medio": "BBC Mundo",
+   "medios": 2
+  },
+  {
+   "seccion": "Cultura",
+   "c": "cultura",
+   "titulo": "Con Clint Eastwood y un puñado de pesetas por Madrid",
+   "url": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/YD3BTCSHFRA6VCP6J55I3NYSFI.jpg?auth=1a3fce227f2b3170eaed0652bd083b72dc2f61d33fcbe12279d553e8b93ace69",
+   "medio": "El País",
+   "medios": 3
+  },
+  {
+   "seccion": "Cultura",
+   "c": "cultura",
+   "titulo": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
+   "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
+   "foto": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
+   "medio": "France 24",
+   "medios": 2
+  },
+  {
+   "seccion": "Cultura",
+   "c": "cultura",
+   "titulo": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
+   "url": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/YHQDNR2NQNN7GCZJRO4TYBNAWY.jpg?auth=f3022dc2da6c628d5313d822e663b377e5a558d6219b47a93bfbf9cd9dc23bef",
+   "medio": "El País",
+   "medios": 1
+  }
+ ]
+}
