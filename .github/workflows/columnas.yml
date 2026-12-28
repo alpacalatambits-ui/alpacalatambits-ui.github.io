@@ -162,7 +162,7 @@ jobs:
           LIBRO = r"libro|novel|poes|poema|poeta|escrit|autor|literat|literari|cuento|editorial|biblioteca|lectur|narrativa|ensayo"
           LANZA = r"lanz|publica|presenta|nuevo libro|nueva novela|novedad|llega a librer|reedit"
           G = "https://news.google.com/rss/search?hl=es-419&gl=CL&ceid=CL:es-419&q="
-          FUENTES = [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("Cine y Literatura", "https://www.cineyliteratura.cl/feed/"), ("El País", PAIS % "babelia"), ("El País", PAIS % "cultura"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("G", G + "literatura+chilena+when:7d"), ("G", G + "lanzamiento+libro+Chile+when:14d"), ("G", G + "columna+opinion+teatro+chileno+when:14d")]
+          FUENTES = [("La Tercera Culto", "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"), ("Cine y Literatura", "https://www.cineyliteratura.cl/feed/"), ("El País", PAIS % "babelia"), ("El País", PAIS % "cultura"), ("CIPER", "https://www.ciperchile.cl/feed/"), ("G", G + "literatura+chilena+when:7d"), ("G", G + "lanzamiento+libro+Chile+when:14d"), ("G", G + "columna+opinion+teatro+chileno+when:14d"), ("G", G + "columna+literatura+chilena+when:14d")]
           pool = []
           for medio, url in FUENTES:
               try:
@@ -190,14 +190,14 @@ jobs:
 
           def es_columna(i):
               firma = hay(r"^\[(crítica|ensayo|opinión)\]|columna", i["titulo"])
-              return firma and (hay(r"teatro|teatral", todo(i)) or (hay(CHILE, todo(i)) and hay(LIBRO, todo(i))))
+              return firma and (hay(r"teatro|teatral", i["titulo"]) or hay(CHILE, i["titulo"]) or hay(r"(escritor|escritora|autor|autora|poeta|narrador|novela|poemario|dramaturg)\w* (nacional|chilen)", i["d"]))
 
           CUPOS = [
               ("Literatura chilena", de_chile),
               ("Literatura chilena", de_chile),
               ("Columna de opinión", es_columna),
               ("Literatura latinoamericana", lambda i: hay(LATAM, todo(i)) and hay(LIBRO, todo(i)) and not hay(CHILE, i["titulo"])),
-              ("Lanzamiento", lambda i: hay(LANZA, i["titulo"]) and hay(LIBRO, i["titulo"])),
+              ("Lanzamiento", lambda i: hay(LANZA, i["titulo"]) and hay(r"novela|poemario|poes|cuentos|ensayo|editorial|universi|acad|narrativa", i["titulo"]) and not hay(r"encuesta|informe|balance", i["titulo"])),
               ("Literatura", lambda i: hay(LIBRO, i["titulo"])),
           ]
           usados = {}
@@ -215,7 +215,7 @@ jobs:
                           pass
                   usados[i["medio"]] = usados.get(i["medio"], 0) + 1
                   puestas.append(i)
-                  noticias.append({"seccion": nombre_cupo, "c": "cultura", "titulo": i["titulo"], "url": i["url"], "foto": i["foto"], "medio": i["medio"], "medios": 1, "autor": i["autor"] if nombre_cupo == "Columna de opinión" else ""})
+                  noticias.append({"seccion": nombre_cupo, "c": "cultura", "titulo": i["titulo"], "url": i["url"], "foto": i["foto"], "medio": i["medio"], "medios": 1, "autor": i["autor"] if nombre_cupo == "Columna de opinión" and i["autor"] != i["medio"] else ""})
                   return True
               print("CUPO VACIO", nombre_cupo)
               return False
