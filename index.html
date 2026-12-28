@@ -154,7 +154,7 @@ q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana
 })();
 </script>
 <script>
-(function envivo(){const f=document.querySelector('.hero iframe');f.id='camara';f.src=f.src+'&enablejsapi=1';window.onYouTubeIframeAPIReady=()=>new YT.Player('camara',{events:{onReady:e=>{const p=e.target;p.mute();p.playVideo();setTimeout(()=>p.seekTo(p.getDuration(),true),1500)}}});const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.body.appendChild(t)})();
+(function envivo(){const f=document.querySelector('.hero iframe');f.id='camara';f.src=f.src+'&enablejsapi=1';let salto=false;window.onYouTubeIframeAPIReady=()=>new YT.Player('camara',{events:{onReady:e=>{e.target.mute();e.target.playVideo()},onStateChange:e=>{if(e.data===1&&!salto){salto=true;setTimeout(()=>e.target.seekTo(Date.now()/1000,true),1500)}}}});const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.body.appendChild(t)})();
 </script>
 </body>
 </html>
