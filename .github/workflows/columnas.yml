@@ -118,6 +118,10 @@ jobs:
                       items += got
                   except Exception as e:
                       print("FALLA", sec, medio, e)
+              if sec == "Chile":
+                  items = [i for i in items if not re.search(r"/(mundo|internacional)/", i["url"])]
+              if sec == "Latinoam\u00e9rica":
+                  items = [i for i in items if re.search(r"am[\u00e9e]rica latina|latinoam|argentin|boliv|brasil|colombi|cuba|ecuador|m[\u00e9e]xic|paraguay|per[\u00fau]|uruguay|venezuel|guatemal|hondur|salvador|nicaragua|costa rica|panam|dominican|hait", i["titulo"], re.I)]
               datos[sec] = items
 
           TODO = [i for v in datos.values() for i in v]
@@ -154,6 +158,7 @@ jobs:
               p = page(url)
               titulo = meta(p, "og:title") or meta(p, "twitter:title")
               titulo = re.split(r"\s+[|\u2013]\s+", titulo)[0].strip()
+              titulo = re.sub(r"\s+-\s+(CIPER|The Clinic|El Desconcierto)[^-]*$", "", titulo)
               autor = meta(p, "author")
               m = re.match(r"(?:Columna|Opini\u00f3n) de ([^:]+):\s*(.+)", titulo)
               if m:
