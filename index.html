@@ -25,11 +25,12 @@ main{max-width:1000px;margin:0 auto;padding:24px 16px}
 .top{height:170px!important}
 </style>
 <style>
-.hero .cam{position:absolute;left:20px;top:20px;max-width:min(340px,70%);display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px 18px;border-radius:18px;background:rgba(10,12,24,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;z-index:2}
-.hero .cam small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
-.hero .cam span{font-size:23px;font-weight:700;line-height:1.2}
-.hero .cam button{margin-top:4px;font:inherit;font-size:12px;cursor:pointer;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:2px 10px}
-@media(max-width:600px){.hero .cam{left:8px;top:8px;padding:6px 10px}.hero .cam span{font-size:14px}}
+.hero .cam{position:absolute;left:0;right:0;bottom:0;height:9.5%;min-height:40px;background:#000;color:#fff;z-index:1;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 125px 0 250px}
+.hero .cam small{font-size:18px}
+.hero .cam span{font-size:clamp(13px,1.8vw,19px);font-weight:700;line-height:1.15;text-align:center}
+.hero .cam button{flex:none;font:inherit;font-size:12px;cursor:pointer;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:2px 10px}
+.hero .hi{z-index:2}
+@media(max-width:600px){.hero .cam{padding:0 8px 0 45%;gap:6px}.hero .cam small,.hero .cam button{display:none}}
 </style>
 </head>
 <body>
@@ -63,7 +64,7 @@ article{transition:transform .15s}article:hover{transform:translateY(-3px)}
 <header class="hero">
 <iframe src="https://www.youtube.com/embed/_Nrt155MExU?autoplay=1&mute=1&controls=0&playsinline=1" title="Cámara en vivo de Santiago" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
 <div class="hi"><div class="clock" id="clock"></div><div id="hola"></div><div id="fecha"></div></div>
-<div class="cam"><small>📍 Cámara en vivo</small><span id="lugar">Santiago</span><button id="otra" type="button">Otra cámara ↻</button></div>
+<div class="cam"><small>📍</small><span id="lugar">Santiago</span><button id="otra" type="button">Otra cámara ↻</button></div>
 </header>
 
 <p class="sub">Noticias al 27 de diciembre de 2026, cerca de las 22:00. El pronóstico se actualiza al abrir la página. Cada foto pertenece al medio que se indica en ella.</p>
@@ -162,7 +163,7 @@ q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana
 })();
 </script>
 <script>
-(function rotar(){const C=[['_Nrt155MExU','Ñuñoa: cordillera de los Andes, Estadio Nacional y Villa Olímpica','Santiago Skyline Live'],['GKZcU2yo1TE','Sanhattan y Costanera Center, vistos desde Tobalaba','Ledrium'],['NS6uYWtwWvA','Cruce de Tobalaba con Av. Providencia','Ledrium'],['ZO2eb-uc9Yc','Av. Providencia entre Tobalaba y Los Leones','Ledrium'],['S-idVvyEN6g','Peñalolén, sector oriente de Santiago','Ledrium']];const f=document.querySelector('.hero iframe'),txt=document.getElementById('lugar');let i=Math.floor(Math.random()*C.length),player,salto=false,reloj;f.id='camara';f.src=f.src+'&enablejsapi=1';const poner=()=>{const c=C[i];txt.textContent=c[1];salto=false;player.loadVideoById(c[0]);player.mute()};const seguir=()=>{i=(i+1)%C.length;poner();clearInterval(reloj);reloj=setInterval(seguir,120000)};window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('camara',{events:{onReady:()=>{poner();reloj=setInterval(seguir,120000);document.getElementById('otra').onclick=seguir},onStateChange:e=>{if(e.data===1&&!salto){salto=true;setTimeout(()=>player.seekTo(Date.now()/1000,true),1500)}},onError:()=>setTimeout(seguir,3000)}})};const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.body.appendChild(t)})();
+(function rotar(){const C=[['_Nrt155MExU','Ñuñoa: cordillera, Estadio Nacional y Villa Olímpica','Santiago Skyline Live'],['GKZcU2yo1TE','Sanhattan y Costanera Center, vistos desde Tobalaba','Ledrium'],['NS6uYWtwWvA','Cruce de Tobalaba con Av. Providencia','Ledrium'],['ZO2eb-uc9Yc','Av. Providencia entre Tobalaba y Los Leones','Ledrium'],['S-idVvyEN6g','Peñalolén, sector oriente de Santiago','Ledrium']];const f=document.querySelector('.hero iframe'),txt=document.getElementById('lugar');let i=Math.floor(Math.random()*C.length),player,salto=false,reloj;f.id='camara';f.src=f.src+'&enablejsapi=1';const poner=()=>{const c=C[i];txt.textContent=c[1];salto=false;player.loadVideoById(c[0]);player.mute()};const seguir=()=>{i=(i+1)%C.length;poner();clearInterval(reloj);reloj=setInterval(seguir,120000)};window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('camara',{events:{onReady:()=>{poner();reloj=setInterval(seguir,120000);document.getElementById('otra').onclick=seguir},onStateChange:e=>{if(e.data===1&&!salto){salto=true;setTimeout(()=>player.seekTo(Date.now()/1000,true),1500)}},onError:()=>setTimeout(seguir,3000)}})};const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.body.appendChild(t)})();
 </script>
 </body>
 </html>
