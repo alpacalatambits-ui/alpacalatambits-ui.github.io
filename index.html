@@ -178,13 +178,51 @@ q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana
 #visor .barra{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 14px;background:#1e2247;color:#fff}
 #visor .barra a,#visor .barra button{color:#fff;background:#ff7a59;border:0;border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;text-decoration:none;cursor:pointer}
 #visor iframe{flex:1;border:0;width:100%}
+#visor iframe[hidden],#visor .ficha[hidden]{display:none}
+#visor .ficha{flex:1;overflow:auto;color:#1c1c1c;padding:0 0 28px;font-family:Georgia,serif}
+#visor .ficha img{width:100%;max-height:46%;object-fit:cover;display:block}
+#visor .ficha div{padding:0 32px}
+#visor .ficha h2{font-size:28px;line-height:1.25;margin:20px 0 8px}
+#visor .ficha p{font-size:19px;line-height:1.65}
+#visor .ficha .quien{font:14px system-ui,sans-serif;color:#b5482c;margin:0}
+#visor .ficha .nota{font:13px system-ui,sans-serif;color:#777}
 </style>
 <dialog id="visor">
   <div class="barra"><span></span><div><a target="_blank" rel="noopener">Abrir aparte ↗</a> <button type="button">Cerrar ✕</button></div></div>
   <iframe title="Artículo" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <div class="ficha" hidden></div>
 </dialog>
 <script>
 (function () {
+  var datos = {};
+  fetch('https://raw.githubusercontent.com/alpacalatambits-ui/alpacalatambits-ui.github.io/main/noticias.json', { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      j.columnas.concat(j.noticias).forEach(function (n) { datos[new URL(n.url, location.href).href] = n; });
+    }).catch(function () {});
+  var ficha = document.querySelector('#visor .ficha');
+  function nuevo(tag, texto, clase) {
+    var el = document.createElement(tag);
+    if (texto) el.textContent = texto;
+    if (clase) el.className = clase;
+    return el;
+  }
+  function armarFicha(a) {
+    var n = datos[a.href] || {}, card = a.closest('article'), img = card.querySelector('img');
+    var foto = n.foto || (img && img.src), titulo = n.titulo || a.textContent;
+    var caja = nuevo('div');
+    ficha.replaceChildren();
+    if (foto && foto.indexOf('https:') === 0) {
+      var f = nuevo('img'); f.src = foto; f.alt = ''; f.onerror = function () { f.remove(); }; ficha.appendChild(f);
+    }
+    caja.appendChild(nuevo('h2', titulo));
+    var quien = [n.firma || n.autor, n.medio].filter(Boolean).join(' · ');
+    if (quien) caja.appendChild(nuevo('p', quien, 'quien'));
+    caja.appendChild(nuevo('p', n.resumen || 'Esta nota no trae resumen.'));
+    caja.appendChild(nuevo('p', 'Este medio no permite mostrar su página aquí. Para leerlo completo usa «Abrir aparte».', 'nota'));
+    ficha.appendChild(caja);
+    ficha.scrollTop = 0;
+  }
   var DENTRO = ['eldesconcierto.cl', 'theclinic.cl', 'latercera.com', 'elpais.com'];
   var visor = document.getElementById('visor'), marco = visor.querySelector('iframe');
   visor.querySelector('button').onclick = function () { visor.close(); };
@@ -195,18 +233,13 @@ q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana
     if (!a || a.href.indexOf('https:') !== 0 || e.metaKey || e.ctrlKey) return;
     var host = new URL(a.href).hostname.replace('www.', '');
     e.preventDefault();
-    if (DENTRO.indexOf(host) > -1) {
-      visor.querySelector('.barra span').textContent = host;
-      visor.querySelector('.barra a').href = a.href;
-      marco.src = a.href;
-      visor.showModal();
-      return;
-    }
-    var w = Math.max(520, Math.min(760, window.outerWidth - 120));
-    var h = Math.max(520, Math.min(720, window.outerHeight - 120));
-    var x = Math.round(window.screenX + (window.outerWidth - w) / 2);
-    var y = Math.round(window.screenY + (window.outerHeight - h) / 2);
-    window.open(a.href, '_blank', 'popup,noopener,width=' + w + ',height=' + h + ',left=' + x + ',top=' + y);
+    var dentro = DENTRO.indexOf(host) > -1;
+    visor.querySelector('.barra span').textContent = host;
+    visor.querySelector('.barra a').href = a.href;
+    marco.hidden = !dentro;
+    ficha.hidden = dentro;
+    if (dentro) marco.src = a.href; else armarFicha(a);
+    visor.showModal();
   });
 })();
 </script>
