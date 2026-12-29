@@ -171,17 +171,44 @@ q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana
 <script>
 (function rotar(){const C=[['_Nrt155MExU','Ñuñoa: cordillera, Estadio Nacional y Villa Olímpica','Santiago Skyline Live'],['GKZcU2yo1TE','Sanhattan y Costanera Center, vistos desde Tobalaba','Ledrium'],['NS6uYWtwWvA','Cruce de Tobalaba con Av. Providencia','Ledrium'],['ZO2eb-uc9Yc','Av. Providencia entre Tobalaba y Los Leones','Ledrium'],['S-idVvyEN6g','Peñalolén, sector oriente de Santiago','Ledrium']];const f=document.querySelector('.hero iframe'),txt=document.getElementById('lugar');let i=Math.floor(Math.random()*C.length),player,salto=false,reloj;f.id='camara';f.src=f.src+'&enablejsapi=1';const poner=()=>{const c=C[i];txt.textContent=c[1];salto=false;player.loadVideoById(c[0]);player.mute()};const seguir=()=>{i=(i+1)%C.length;poner();clearInterval(reloj);reloj=setInterval(seguir,120000)};window.onYouTubeIframeAPIReady=()=>{player=new YT.Player('camara',{events:{onReady:()=>{poner();reloj=setInterval(seguir,120000);document.getElementById('otra').onclick=seguir},onStateChange:e=>{if(e.data===1&&!salto){salto=true;setTimeout(()=>player.seekTo(Date.now()/1000,true),1500)}},onError:()=>setTimeout(seguir,3000)}})};const t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.body.appendChild(t)})();
 </script>
+<style>
+#visor{width:min(900px,92vw);height:88vh;padding:0;border:0;border-radius:16px;overflow:hidden;background:#fff}
+#visor[open]{display:flex;flex-direction:column}
+#visor::backdrop{background:rgba(0,0,0,.65)}
+#visor .barra{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 14px;background:#1e2247;color:#fff}
+#visor .barra a,#visor .barra button{color:#fff;background:#ff7a59;border:0;border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;text-decoration:none;cursor:pointer}
+#visor iframe{flex:1;border:0;width:100%}
+</style>
+<dialog id="visor">
+  <div class="barra"><span></span><div><a target="_blank" rel="noopener">Abrir aparte ↗</a> <button type="button">Cerrar ✕</button></div></div>
+  <iframe title="Artículo" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</dialog>
 <script>
-document.querySelector('.g').addEventListener('click', function (e) {
-  var a = e.target.closest('a');
-  if (!a || a.href.indexOf('http') !== 0) return;
-  e.preventDefault();
-  var w = Math.max(520, Math.min(760, window.outerWidth - 120));
-  var h = Math.max(520, Math.min(720, window.outerHeight - 120));
-  var x = Math.round(window.screenX + (window.outerWidth - w) / 2);
-  var y = Math.round(window.screenY + (window.outerHeight - h) / 2);
-  window.open(a.href, '_blank', 'popup,noopener,width=' + w + ',height=' + h + ',left=' + x + ',top=' + y);
-});
+(function () {
+  var DENTRO = ['eldesconcierto.cl', 'theclinic.cl', 'latercera.com', 'elpais.com'];
+  var visor = document.getElementById('visor'), marco = visor.querySelector('iframe');
+  visor.querySelector('button').onclick = function () { visor.close(); };
+  visor.addEventListener('click', function (e) { if (e.target === visor) visor.close(); });
+  visor.addEventListener('close', function () { marco.src = 'about:blank'; });
+  document.querySelector('.g').addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    if (!a || a.href.indexOf('https:') !== 0 || e.metaKey || e.ctrlKey) return;
+    var host = new URL(a.href).hostname.replace('www.', '');
+    e.preventDefault();
+    if (DENTRO.indexOf(host) > -1) {
+      visor.querySelector('.barra span').textContent = host;
+      visor.querySelector('.barra a').href = a.href;
+      marco.src = a.href;
+      visor.showModal();
+      return;
+    }
+    var w = Math.max(520, Math.min(760, window.outerWidth - 120));
+    var h = Math.max(520, Math.min(720, window.outerHeight - 120));
+    var x = Math.round(window.screenX + (window.outerWidth - w) / 2);
+    var y = Math.round(window.screenY + (window.outerHeight - h) / 2);
+    window.open(a.href, '_blank', 'popup,noopener,width=' + w + ',height=' + h + ',left=' + x + ',top=' + y);
+  });
+})();
 </script>
 </body>
 </html>
