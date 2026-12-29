@@ -233,6 +233,14 @@ q('.sub').textContent='Actualizado el '+d.actualizado+'. Se renueva cada mañana
     if (!a || a.href.indexOf('https:') !== 0 || e.metaKey || e.ctrlKey) return;
     var host = new URL(a.href).hostname.replace('www.', '');
     e.preventDefault();
+    if (!window.matchMedia('(display-mode: fullscreen)').matches) {
+      var w = Math.max(520, Math.min(760, window.outerWidth - 120));
+      var h = Math.max(520, Math.min(720, window.outerHeight - 120));
+      var x = Math.round(window.screenX + (window.outerWidth - w) / 2);
+      var y = Math.round(window.screenY + (window.outerHeight - h) / 2);
+      window.open(a.href, '_blank', 'popup,noopener,width=' + w + ',height=' + h + ',left=' + x + ',top=' + y);
+      return;
+    }
     var dentro = DENTRO.indexOf(host) > -1;
     visor.querySelector('.barra span').textContent = host;
     visor.querySelector('.barra a').href = a.href;
