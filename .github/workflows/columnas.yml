@@ -74,12 +74,13 @@ jobs:
                               img = u
                   d = " ".join((c.text or "") for c in it.iter() if nombre(c) in ("description", "category"))
                   au = next((c.text for c in it.iter() if nombre(c) == "creator" and c.text), "")
+                  r = next((c.text for c in it.iter() if nombre(c) in ("description", "summary") and c.text), "")
                   if not t or not link or not link.startswith("http"):
                       continue
                   if f and (AHORA - f).total_seconds() > horas * 3600:
                       continue
                   link = link.replace("http://", "https://")
-                  out.append({"titulo": t, "d": d[:600], "autor": au, "url": link, "foto": img or "", "medio": medio, "f": f or AHORA})
+                  out.append({"titulo": t, "r": r, "d": d[:600], "autor": au, "url": link, "foto": img or "", "medio": medio, "f": f or AHORA})
               return out
 
           VACIAS = set("para como pero sobre entre desde hasta este esta estos estas tras ante segun contra durante donde cuando quien sera seran esta estan tiene tienen hace nuevo nueva anos dias chile chileno chilena gobierno presidente pais mundo video fotos vivo".split())
@@ -259,6 +260,23 @@ jobs:
                   columnas += [x for x in ANTES.get("columnas", []) if x.get("medio") == c[0]]
 
           hoy = dt.datetime.now(ZoneInfo("America/Santiago")).strftime("%d-%m-%Y a las %H:%M")
+          def cortar(t):
+              t = html.unescape(re.sub(r"<[^>]+>", " ", t or ""))
+              t = " ".join(t.split())
+              return t if len(t) <= 300 else t[:300].rsplit(" ", 1)[0] + "\u2026"
+
+          RES = {i["url"]: (i.get("r", ""), i.get("autor", "")) for i in TODO + pool}
+          for n in columnas + noticias:
+              r, a = RES.get(n["url"], ("", ""))
+              if "news.google.com" in n["url"]:
+                  r = ""
+              elif not r:
+                  try:
+                      r = meta(page(n["url"]), "og:description")
+                  except Exception:
+                      r = n.get("resumen", "")
+              n["resumen"] = cortar(r)
+              n["firma"] = n.get("autor") or (a if a != n["medio"] else "")
           with open("noticias.json", "w", encoding="utf-8") as fh:
               json.dump({"actualizado": hoy, "columnas": columnas, "noticias": noticias}, fh, ensure_ascii=False, indent=1)
           print("noticias", len(noticias), "columnas", len(columnas))
