@@ -32,6 +32,12 @@ main{max-width:1000px;margin:0 auto;padding:24px 16px}
 .hero .hi{z-index:2}
 @media(max-width:600px){.hero .cam{padding:0 8px 0 45%;gap:6px}.hero .cam small,.hero .cam button{display:none}}
 </style>
+<style>
+.g article{position:relative;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.g article:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.g article .in,.g article .in a{position:static}
+.g article .in a::after{content:"";position:absolute;inset:0;z-index:5}
+</style>
 </head>
 <body>
 <main>
