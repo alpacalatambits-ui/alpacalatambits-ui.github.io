@@ -176,9 +176,11 @@ document.querySelector('.g').addEventListener('click', function (e) {
   var a = e.target.closest('a');
   if (!a || a.href.indexOf('http') !== 0) return;
   e.preventDefault();
-  var w = Math.min(820, screen.availWidth - 40), h = screen.availHeight - 80;
-  var x = Math.round((screen.availWidth - w) / 2);
-  window.open(a.href, '_blank', 'popup,noopener,width=' + w + ',height=' + h + ',left=' + x + ',top=40');
+  var w = Math.max(520, Math.min(760, window.outerWidth - 120));
+  var h = Math.max(520, Math.min(720, window.outerHeight - 120));
+  var x = Math.round(window.screenX + (window.outerWidth - w) / 2);
+  var y = Math.round(window.screenY + (window.outerHeight - h) / 2);
+  window.open(a.href, '_blank', 'popup,noopener,width=' + w + ',height=' + h + ',left=' + x + ',top=' + y);
 });
 </script>
 </body>
