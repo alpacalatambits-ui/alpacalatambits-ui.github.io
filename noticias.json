@@ -1,166 +1,202 @@
 {
- "actualizado": "28-12-2026 a las 08:08",
+ "actualizado": "28-12-2026 a las 21:37",
  "columnas": [
   {
    "c": "chile",
    "medio": "CIPER",
-   "titulo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
-   "autor": "María Paz Aedo",
-   "url": "https://www.ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica/",
-   "foto": "https://www.ciperchile.cl/wp-content/uploads/A_UNO_1789129-scaled.jpg"
+   "titulo": "El Banco Central y el IPC sin apellidos",
+   "autor": "Carlos J. García",
+   "url": "https://www.ciperchile.cl/2026/12/28/el-banco-central-y-el-ipc-sin-apellidos/",
+   "foto": "https://www.ciperchile.cl/wp-content/uploads/A_UNO_1780525.jpg",
+   "resumen": "",
+   "firma": "Carlos J. García"
   },
   {
    "c": "chile",
    "medio": "El Desconcierto",
-   "titulo": "Juzgar hasta derrotar",
-   "autor": "Baltasar Garzón",
-   "url": "https://eldesconcierto.cl/opinion/juzgar-derrotar-n5465237",
-   "foto": "https://media.eldesconcierto.cl/p/ea67d21791144874a226975d39b00c30/adjuntos/378/imagenes/100/139/0100139884/1200x675/smart/meo.png"
+   "titulo": "El Mapocho teñido de verde: escasez, contaminación y dimensiones emocionales de la crisis hídrica chilena",
+   "autor": "Paula Contreras",
+   "url": "https://eldesconcierto.cl/opinion/el-mapocho-tenido-verde-escasez-contaminacion-y-dimensiones-emocionales-la-crisis-hidrica-chilena-n5465261",
+   "foto": "https://media.eldesconcierto.cl/p/36f68459aa5ad5637dd169a94a86eb04/adjuntos/378/imagenes/100/139/0100139518/1200x675/579x261:599x281/contaminacion-el-mapocho-parlamentarios-exigen-cogrid-urgente-riesgo-racionamiento-agua-la-rm.jpg",
+   "resumen": "La crisis no ocurre de repente, se acumula. El estero Puangue tardó más de una década en secarse; la contaminación del Mapocho se ha repetido al menos tres veces en treinta días, siempre con las mismas promesas de investigación y monitoreo.",
+   "firma": "Paula Contreras"
   },
   {
    "c": "chile",
    "medio": "The Clinic",
-   "titulo": "Lo que todavía resiste",
-   "autor": "Pablo Zeballos",
-   "url": "https://www.theclinic.cl/2026/12/27/columna-de-pablo-zeballos-lo-que-todavia-resiste/",
-   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838454-whatsapp-image-2026-12-24-at-2-35-24-pm.jpg"
+   "titulo": "Cuando las emergencias lo cambian todo",
+   "autor": "Luis Cordero",
+   "url": "https://www.theclinic.cl/2026/12/27/columna-de-luis-cordero-cuando-las-emergencias-lo-cambian-todo/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838628-whatsapp-image-2026-12-24-at-12-08-11-pm.jpg",
+   "resumen": "Luis Cordero compara el caso Los Bronces con el precedente de Celco Valdivia para analizar cómo una crisis ambiental puede alterar la regulación, la confianza pública y la agenda de inversiones en Chile.",
+   "firma": "Luis Cordero"
   }
  ],
  "noticias": [
   {
    "seccion": "Chile",
    "c": "chile",
-   "titulo": "Acciones mundiales y futuros de Wall Street caen tras ataque de Estados Unidos contra Cuba",
-   "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-ataque-de-estados-unidos-contra-cuba/",
-   "foto": "https://www.latercera.com/resizer/v2/PJ3XY6KI6IG54P4N33VH6M5HPA.jpg?auth=f2a09b34c6e048c5bff6be423b166e8bc358c3bc48f9633b173e95ed35289439&smart=true&width=5511&height=3674",
+   "titulo": "Ataque militar de EE.UU. a Cuba",
+   "url": "https://www.latercera.com/editorial/noticia/ataque-militar-de-eeuu-a-cuba/",
+   "foto": "https://www.latercera.com/resizer/v2/C6SM5RRIYNDHRELE56HOPNMZYI.JPG?auth=30501ef94e1f17e99f5dc61cc4ee16d4e078aceee05f0459af1653f7fd73912b&smart=true&width=3720&height=2846",
    "medio": "La Tercera",
-   "medios": 5
+   "medios": 8,
+   "resumen": "Aun cuando el régimen cubano debería terminarse, es cuestionable que ello se haga a través de acciones unilaterales al margen de la comunidad internacional, más aún cuando no parece haber un plan si el régimen termina colapsando.",
+   "firma": "Editorial La Tercera"
   },
   {
    "seccion": "Chile",
    "c": "chile",
-   "titulo": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo",
-   "url": "https://www.latercera.com/nacional/noticia/el-responsable-tiene-nombre-y-apellido-kast-vuelve-a-responsabilizar-a-anglo-american-por-crisis-del-mapocho-y-defiende-respuesta-del-ejecutivo/",
-   "foto": "https://www.latercera.com/resizer/v2/TT2T6YUMHBCBBD5DDFBJ62TLVI.jpg?auth=8b57d56c0cc475df00698e18e6396e31255f97a5c6f32459800e24a51fdcd3ba&smart=true&width=1280&height=854",
-   "medio": "La Tercera",
-   "medios": 2
-  },
-  {
-   "seccion": "Chile",
-   "c": "chile",
-   "titulo": "El plan del Gobierno para abordar pernoctación de personas en situación de calle en el Aeropuerto de Santiago",
-   "url": "https://www.theclinic.cl/2026/12/27/el-plan-del-gobierno-para-abordar-pernoctacion-de-personas-en-situacion-de-calle-en-el-aeropuerto-de-santiago/",
-   "foto": "https://static.theclinic.cl/media/og-watermarked/20261227-1838782-whatsapp-image-2026-12-27-at-11-57-17.jpg",
+   "titulo": "“Son sentimientos encontrados, porque no quiero que le pase nada a mi pueblo”: La reacción de cubanos en Chile tras el ataque de Estados Unidos",
+   "url": "https://www.theclinic.cl/2026/12/28/son-sentimientos-encontrados-porque-no-quiero-que-le-pase-nada-a-mi-pueblo-la-reaccion-de-cubanos-en-chile-tras-el-ataque-de-estados-unidos-a-cuba/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261228-1839181-diseno-sin-titulo-2026-12-28t172607-890.jpg",
    "medio": "The Clinic",
-   "medios": 2
+   "medios": 5,
+   "resumen": "A horas del bombardeo de Estados Unidos a bases militares en Cuba, residentes cubanos en Chile expresaron opiniones divididas frente a la ofensiva impulsada por Donald Trump y a las consecuencias que podría tener para la isla y sus familias. Sin embargo, hay una inclinación a defender la…",
+   "firma": "Agustín Morel"
+  },
+  {
+   "seccion": "Chile",
+   "c": "chile",
+   "titulo": "Níquel y cobalto de Cuba: ¿qué hay detrás de la presión de Estados Unidos?",
+   "url": "https://www.theclinic.cl/2026/12/28/interes-eeuu-niquel-cobalto-cuba-baterias-autos-electricos/",
+   "foto": "https://static.theclinic.cl/media/og-watermarked/20261228-1839300-20241119_113646.jpg",
+   "medio": "The Clinic",
+   "medios": 4,
+   "resumen": "Mientras el debate geopolítico mira hacia La Habana, las reservas de níquel y cobalto de Cuba —concentradas en torno a Moa— enfrentan un bloqueo energético, sanciones y una extracción mínima que limitan su impacto inmediato en el precio de los autos eléctricos, aunque siguen pesando en la pulseada…",
+   "firma": "Leo Mellado"
   },
   {
    "seccion": "Latinoamérica",
    "c": "mundo",
-   "titulo": "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar en La Habana",
+   "titulo": "Trump deja la puerta abierta a nuevos ataques y Cuba dice que no negociará bajo presión",
    "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75c/live/d15dc7f0-029a-11f2-83aa-1be806eb3ef7.jpg",
+   "foto": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6415/live/80e0f1c0-02d2-11f2-abcf-c1c05d62fe1b.jpg",
    "medio": "BBC Mundo",
-   "medios": 5
+   "medios": 6,
+   "resumen": "Tras meses de tensión, EE.UU. realizó un \"ataque de precisión\" que destruyó una instalación militar en el puerto de La Habana en la madrugada del lunes. Miguel Díaz-Canel lo catalogó como un \"golpe limitado pero injustificado\". Gobiernos de la región y el mundo han reaccionado al operativo.",
+   "firma": ""
   },
   {
    "seccion": "Latinoamérica",
    "c": "mundo",
-   "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
-   "foto": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/153e/live/4290b4e0-0247-11f2-bbe6-b9c16e1f1995.jpg",
-   "medio": "BBC Mundo",
-   "medios": 4
+   "titulo": "Trump ataca Cuba: así es la reconstrucción visual del bombardeo a la isla mientras la mayoría dormía",
+   "url": "https://elpais.com/videos/2026-12-28/trump-ataca-cuba-asi-es-la-reconstruccion-visual-del-bombardeo-a-la-isla-mientras-la-mayoria-dormia.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/EISQOR4HEVAU3DUBDVZHQK2URY.jpeg?auth=9d1d860bf7e734b91e91300ce43d0e938092c0fea923772b7b08aadaa7ebb709",
+   "medio": "El País",
+   "medios": 5,
+   "resumen": "El objetivo de Washington fue “eliminar su programa de drones y misiles” que ponía en peligro la seguridad nacional, pero La Habana niega la acusación",
+   "firma": "Mia Sabelly Carrera"
   },
   {
    "seccion": "Latinoamérica",
    "c": "mundo",
-   "titulo": "\"La oportunidad de liberar a Cuba\": Trump ahonda la tensión por una posible intervención en la isla",
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla",
-   "foto": "https://s.france24.com/media/display/d146d8d0-0261-11f2-ab13-93f4f5b28d02/w:1024/p:16x9/88d73a8224506b20b8b24f3d6f0435255577918d.jpg",
-   "medio": "France 24",
-   "medios": 3
-  },
-  {
-   "seccion": "Estados Unidos",
-   "c": "mundo",
-   "titulo": "Trump dice que no firmará el proyecto de ley de exportación de chips, pero permitirá que entre en vigor",
-   "url": "https://www.latercera.com/mundo/noticia/trump-dice-que-no-firmara-el-proyecto-de-ley-de-exportacion-de-chips-pero-permitira-que-entre-en-vigor/",
-   "foto": "https://www.latercera.com/resizer/v2/SN6RVYMXONHLLNKAKNBEPOEZCE.jpeg?auth=13fb64303ea2f4ee7aab7f79fa91f4e6a0a95a9cf5bbbc5172c95a63c1aec37b&smart=true&width=2931&height=1852",
-   "medio": "La Tercera",
-   "medios": 4
-  },
-  {
-   "seccion": "Estados Unidos",
-   "c": "mundo",
-   "titulo": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
-   "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560?maca=spa-rss-sp-all-1122-rdf",
-   "foto": "https://static.dw.com/image/79299498_6.jpg",
-   "medio": "DW",
-   "medios": 3
-  },
-  {
-   "seccion": "Estados Unidos",
-   "c": "mundo",
-   "titulo": "Ministerio de Comunicaciones de Cuba ante ataque de EE.UU.: “Esta agresión viola el derecho internacional”",
-   "url": "https://www.latercera.com/mundo/noticia/ministerio-de-comunicaciones-de-cuba-ante-ataque-de-eeuu-esta-agresion-viola-el-derecho-internacional/",
-   "foto": "https://www.latercera.com/resizer/v2/XHBTTPF6ABAMZKBEYQSDJK32MM.png?auth=f9a91fcb5450e70240c49b6792486e0f0841d8e8e6c22a591f3b1d50a913ce53&smart=true&width=2262&height=1514",
-   "medio": "La Tercera",
-   "medios": 2
-  },
-  {
-   "seccion": "Europa",
-   "c": "mundo",
-   "titulo": "Radomir Saičić, candidato del movimiento estudiantil, arrasa en las elecciones presidenciales de Serbia",
-   "url": "https://es.euronews.com/2026/12/27/el-movimiento-estudiantil-serbio-ganador-candidato",
-   "foto": "https://images.euronews.com/articles/stories/10/04/99/13/1200x675_cmsv2_57427fb1-acb5-508e-a8e0-2bb30cdb20bf-10049913.jpg",
-   "medio": "Euronews",
-   "medios": 3
-  },
-  {
-   "seccion": "Europa",
-   "c": "mundo",
-   "titulo": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
-   "url": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
-   "foto": "https://images.euronews.com/articles/stories/10/04/97/23/1200x675_cmsv2_247b2b63-83be-5320-a89f-aeaed591c9f5-10049723.jpg",
-   "medio": "Euronews",
-   "medios": 3
-  },
-  {
-   "seccion": "Europa",
-   "c": "mundo",
-   "titulo": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
-   "url": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
-   "foto": "https://s.france24.com/media/display/ef1ae1a0-0165-11f2-838b-dda51d11c6f2/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg",
-   "medio": "France 24",
-   "medios": 2
-  },
-  {
-   "seccion": "Claves del mundo",
-   "c": "mundo",
-   "titulo": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
-   "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/LQMYOG27RNOPNI5H5EUIUD7UD4.jpg?auth=61fbbbf089eab6e96489e7915096e1e5f6b9e998f7bf5a192fa70e2fd5b4ec53",
+   "titulo": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
+   "url": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/36P6SL4PPZEDPPLK4F67TXNQLI.jpg?auth=42e057f2b9a6eed7563abcf37b9e3677f824a1dd99db0bfdc9a500f40a693e8b",
    "medio": "El País",
-   "medios": 3
+   "medios": 3,
+   "resumen": "El presidente justifica el ataque alegando que La Habana es una amenaza directa para EE UU y asegura que está preparado para hablar con la cúpula cubana",
+   "firma": "María Sahuquillo "
   },
   {
-   "seccion": "Claves del mundo",
+   "seccion": "Estados Unidos",
    "c": "mundo",
-   "titulo": "Al menos 11 desaparecidos tras el colapso de un edificio residencial en Leverkusen",
-   "url": "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
-   "foto": "https://imagenes.elpais.com/resizer/v2/LGGKFDMLOFKDXK5LAHMC556FYQ.jpg?auth=311434d1d651f68085b04912a4f5bb1263758adc51356802581a468d1b484a9d",
+   "titulo": "Rusia y China solicitan una reunión de emergencia del Consejo de Seguridad por los ataques de EEUU contra Cuba",
+   "url": "https://www.latercera.com/mundo/noticia/rusia-y-china-solicitan-una-reunion-de-emergencia-del-consejo-de-seguridad-por-los-ataques-de-eeuu-contra-cuba/",
+   "foto": "https://www.latercera.com/resizer/v2/HLLP65S4OFBC3O2NUDDS3UOODM.jpg?auth=579533ae500d3f30018696d9b10e2f5a524c28f5b535b080f152948cf895c724&smart=true&width=2000&height=1334",
+   "medio": "La Tercera",
+   "medios": 5,
+   "resumen": "Lula planea enviar una carta al Consejo de Seguridad de la ONU para que adopte medidas contra EE.UU.",
+   "firma": "Europa Press"
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+   "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/NKLV2UQKAFB7BO6UHC46AOA5B4.JPG?auth=b5f8c4ad832a2b52c02e3c5015f1d4340580cc45cfed0a28ee05259652beef5a",
    "medio": "El País",
-   "medios": 2
+   "medios": 5,
+   "resumen": "Los líderes del Senado y de la Cámara anuncian medidas contra el “aventurerismo militar” del presidente cuando el 3 de enero haya una mayoría demócrata en el Congreso",
+   "firma": "María Sahuquillo ,Luis Doncel ,Paola Nagovitch"
+  },
+  {
+   "seccion": "Estados Unidos",
+   "c": "mundo",
+   "titulo": "Cuba niega que la información para el bombardeo de EE.UU. en La Habana provenga de Venezuela",
+   "url": "https://www.latercera.com/mundo/noticia/cuba-niega-que-la-informacion-para-el-bombardeo-de-eeuu-en-la-habana-provenga-de-venezuela/",
+   "foto": "https://www.latercera.com/resizer/v2/LJ7GAE3GBZH7FIVHBHKB6INKPA.jpg?auth=8bb175cdaaa1ce95756ca2c914e8719913d7246e6df4ba250aec404a5fc42f10&smart=true&width=1969&height=1338",
+   "medio": "La Tercera",
+   "medios": 2,
+   "resumen": "“La información, tal y como he dicho, del gobierno revolucionario es que las acusaciones son falsas, inaceptables, injustificables y moralmente injustificables”, afirmó el embajador Jorge Luis Mayo durante una rueda de prensa en Caracas.",
+   "firma": "Europa Press, Rodrigo Gómez S."
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "Macron critica la intervención de EE.UU. en Cuba y Trump le insta a concentrarse \"en la Revolución francesa\"",
+   "url": "https://es.euronews.com/2026/12/28/macron-critica-la-intervencion-de-eeuu-en-cuba-y-trump-le-insta-a-concentrarse-en-la-revol",
+   "foto": "https://images.euronews.com/articles/stories/10/05/09/05/1200x675_cmsv2_2cd868de-0435-5ffd-89fd-1c6e2a11decb-10050905.jpg",
+   "medio": "Euronews",
+   "medios": 3,
+   "resumen": "\"Emmanuel Macron, pronto expresidente de Francia, un país que no tiene absolutamente nada que ver con Cuba (...), se oponía a este ataque\", lamentó Donald Trump en su red, Truth Social.",
+   "firma": ""
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "El presidente cubano, Miguel Díaz Canel, afirma que la isla \"nunca atacará a EE.UU.\"",
+   "url": "https://es.euronews.com/2026/12/28/el-presidente-cubano-miguel-diaz-canel-afirma-que-la-isla-nunca-atacara-a-eeuu",
+   "foto": "https://images.euronews.com/articles/stories/10/05/09/08/1200x675_cmsv2_5e4f590d-9491-5174-8fcf-aec7e40a1781-10050908.jpg",
+   "medio": "Euronews",
+   "medios": 3,
+   "resumen": "El presidente cubano rechaza las justificaciones de Washington tras el ataque militar estadounidense contra La Habana y afirma que su país no renunciará a su soberanía.",
+   "firma": ""
+  },
+  {
+   "seccion": "Europa",
+   "c": "mundo",
+   "titulo": "Finlandia asegura que Putin admitió la \"gravedad\" del caso del misil ruso derribado en territorio finlandés",
+   "url": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
+   "foto": "https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg",
+   "medio": "France 24",
+   "medios": 2,
+   "resumen": "El presidente ruso, Vladímir Putin, admitió hoy la \"gravedad\" y asumió la responsabilidad del incidente ocurrido la pasada semana, cuando Finlandia derribó un misil ruso KH-101. Su declaración tuvo lugar este lunes 28 de diciembre, durante una conversación telefónica con el mandatario del país…",
+   "firma": ""
   },
   {
    "seccion": "Claves del mundo",
    "c": "mundo",
-   "titulo": "Reportan tres explosiones en bastión de Hezbolá en capital de Líbano",
-   "url": "https://www.dw.com/es/reportan-tres-explosiones-en-bastión-de-hezbolá-en-capital-de-líbano/a-80302469?maca=spa-rss-sp-all-1122-rdf",
-   "foto": "",
+   "titulo": "Más de 75.000 palestinos han muerto en Gaza desde octubre 2023",
+   "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/LUHAWBGV25I65NQKHLU2QJ545E.jpg?auth=8801c90894dcde8e45b8ce9f09baab4775a557285f02bac517d8505aed55ed01",
+   "medio": "El País",
+   "medios": 2,
+   "resumen": "Tropas israelíes mataron este lunes a un enfermero y a una mujer, e hirieron a una anciana cerca de la llamada línea amarilla en el sur de la Franja",
+   "firma": "EFE"
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "El exilio cubano en Miami, rendido ante el ataque a la isla: “Trump les va a meter mano”",
+   "url": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/LOD44VEVCZBZNIXROJCVUNXNTM.JPG?auth=4fd11d9e0a1e1efaf10da260a43bd037dfef25ea4cbb3b27bcd75fb6f31ef21c",
+   "medio": "El País",
+   "medios": 2,
+   "resumen": "Cientos de cubanos se congregaron en el restaurante Versailles, bastión del exilio en la ciudad de Florida, para celebrar la operación militar",
+   "firma": "Carla Gloria Colomé"
+  },
+  {
+   "seccion": "Claves del mundo",
+   "c": "mundo",
+   "titulo": "Serbia da un vuelco: el candidato estudiantil arrasa en las urnas",
+   "url": "https://www.dw.com/es/serbia-da-un-vuelco-el-candidato-estudiantil-arrasa-en-las-urnas/a-80303225?maca=spa-rss-sp-all-1122-rdf",
+   "foto": "https://static.dw.com/image/80302294_6.jpg",
    "medio": "DW",
-   "medios": 2
+   "medios": 2,
+   "resumen": "El profesor de Química Radomir Saicic logra el 84,75 % de los votos y consolida el giro político impulsado por las protestas estudiantiles contra la corrupción y el autoritarismo.",
+   "firma": ""
   },
   {
    "seccion": "Cultura",
@@ -169,7 +205,20 @@
    "url": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
    "foto": "https://imagenes.elpais.com/resizer/v2/YD3BTCSHFRA6VCP6J55I3NYSFI.jpg?auth=1a3fce227f2b3170eaed0652bd083b72dc2f61d33fcbe12279d553e8b93ace69",
    "medio": "El País",
-   "medios": 3
+   "medios": 3,
+   "resumen": "El productor español recuerda cuando acompañó al actor en un rodaje en los sesenta y un posterior reencuentro tras el Oscar a ‘Belle Époque’",
+   "firma": "Andrés Vicente Gómez"
+  },
+  {
+   "seccion": "Cultura",
+   "c": "cultura",
+   "titulo": "Lo bueno y lo malo de la serie de Harry Potter de HBO: entre la fidelidad al libro y un programa “agotadoramente vacío”",
+   "url": "https://www.latercera.com/culto/noticia/lo-bueno-y-lo-malo-de-la-serie-de-harry-potter-de-hbo-entre-la-fidelidad-al-libro-y-un-programa-agotadoramente-vacio/",
+   "foto": "https://www.latercera.com/resizer/v2/ZYMM7FZ7IRBZTIIZJSBAFX3F3Q.jpg?auth=8e41eb142c96cdc2a395b8e609fe9974d1c104f09901a69915c607f0c81e709b&smart=true&width=1400&height=933",
+   "medio": "La Tercera Culto",
+   "medios": 2,
+   "resumen": "La adaptación televisiva de HBO es uno de los sucesos del streaming de fin de año, aunque ha dividido a la crítica: suma elogios por ampliar la novela y dotar de más matices al universo mágico, pero enfrenta reproches por reciclar la historia, la falta de novedad y un debate encendido en torno a la…",
+   "firma": "Pablo Retamal N."
   },
   {
    "seccion": "Cultura",
@@ -178,34 +227,31 @@
    "url": "https://www.latercera.com/culto/noticia/los-mejores-discos-y-conciertos-de-2026-en-chile-y-el-mundo/",
    "foto": "https://www.latercera.com/resizer/v2/EUZB5LIU4ZGWND2KL62ZVVLA4I.png?auth=aefc6c16b0132539bf336102ba82e6fa4ecd1ec4a1368c2e17387a4bd21e9d29&smart=true&width=1800&height=1200",
    "medio": "La Tercera Culto",
-   "medios": 2
-  },
-  {
-   "seccion": "Cultura",
-   "c": "cultura",
-   "titulo": "El olvidado precedente de 1943: el día que los relaves de mina La Disputada contaminaron al Mapocho",
-   "url": "https://www.latercera.com/culto/noticia/el-olvidado-precedente-de-1943-el-dia-que-los-relaves-de-mina-la-disputada-contaminaron-al-mapocho/",
-   "foto": "https://www.latercera.com/resizer/v2/PFBKUNKXGNADPJ4GR7JBIG264I.jpg?auth=f2a747540939f7a61af3e6afc7c557e5e410fccf18e5ea5089ed3d8bc43e3933&smart=true&width=1800&height=1200",
-   "medio": "La Tercera Culto",
-   "medios": 1
+   "medios": 2,
+   "resumen": "El año tuvo variedad de títulos y propuestas destacadas; en los discos internacionales, de Fontaines D.C a la nueva era de Charli XCX. En tanto, la cosecha chilena tuvo muchos nombres destacados, de Mon Laferte al salto de Catalina y las Bordonas de Oro y Akriila. Y los escenarios locales tuvieron…",
+   "firma": "Felipe Retamal"
   },
   {
    "seccion": "IA y educación",
    "c": "cultura",
-   "titulo": "¿Podría la inteligencia artificial convertirse en una amenaza para la humanidad?",
-   "url": "https://www.latercera.com/lt-board/noticia/podria-la-inteligencia-artificial-convertirse-en-una-amenaza-para-la-humanidad/",
-   "foto": "https://www.latercera.com/resizer/v2/5UVAKH4GIZC6HJW3ST6BNFCSEY.jpg?auth=af40baa10f3f3fc5d4c8ef6dfa2348119e317661ca68c696783d9c21a27aa2b5&smart=true&width=2416&height=1359",
+   "titulo": "Los dardos al Colegio Médico por su rol “político” en la crisis ambiental del Mapocho",
+   "url": "https://www.latercera.com/nacional/noticia/los-dardos-al-colegio-medico-por-su-rol-politico-en-la-crisis-ambiental-del-mapocho/",
+   "foto": "https://www.latercera.com/resizer/v2/XOBYLHQ77ZAHVKSRVKGBFJHD3Y.jpg?auth=cefd7001ce10da97a24f402f6e543d049c543e1436953dd9e8c69d75e4ce3a6b&smart=true&width=5047&height=3364",
    "medio": "La Tercera",
-   "medios": 1
+   "medios": 1,
+   "resumen": "Luego de que desde el gremio salieran a contradecir una recomendación de las autoridades gubernamentales -que las hortalizas eran seguras- desde distintos frentes han asegurado que el Colmed ha tomado una posición más política que técnica. Incluso, hay quienes evocaron a Izkia Siches y su rol…",
+   "firma": "Ignacia Canales"
   },
   {
    "seccion": "IA y educación",
    "c": "cultura",
-   "titulo": "La visión que le falta a la ley de IA",
-   "url": "https://www.latercera.com/opinion/noticia/la-vision-que-le-falta-a-la-ley-de-ia/",
-   "foto": "https://www.latercera.com/resizer/v2/C7VDL4WKVJBPBJGH7CHDQPKUKM.webp?auth=f33a7f3b14d1518eadf5c0f3cdaf08af7cfad2127f8fa45dd58cdf502096029d&smart=true&width=900&height=600",
-   "medio": "La Tercera",
-   "medios": 1
+   "titulo": "Miles de docentes madrileños en huelga despiden el año con una cabalgata: “La lucha por la educación pública no descansa ni en vacaciones”",
+   "url": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html",
+   "foto": "https://imagenes.elpais.com/resizer/v2/AH6EYHZVLRAMXJ77Y5PXI2O3GQ.jpg?auth=fb8d3f1511d3d4e19943bc7f1dd7e84ed93e15f7f71dc7f555486fa77dfc2b09",
+   "medio": "El País",
+   "medios": 1,
+   "resumen": "Los profesores, que llevan 76 días en paro, aseguran que en 2027 seguirán en las calles hasta que la Comunidad se siente a negociar",
+   "firma": "Fiona Aquino"
   },
   {
    "seccion": "IA y educación",
@@ -214,7 +260,9 @@
    "url": "https://theconversation.com/la-ia-en-2027-pincha-la-burbuja-o-habra-superinteligencia-287095",
    "foto": "https://images.theconversation.com/files/779867/original/file-20261221-76-gdut4w.jpg?ixlib=rb-4.1.1&rect=0%2C780%2C8256%2C4128&q=45&auto=format&w=1356&h=668&fit=crop",
    "medio": "The Conversation",
-   "medios": 1
+   "medios": 1,
+   "resumen": "Análisis de un experto del desarrollo de la inteligencia artificial en el año 2027.",
+   "firma": ""
   },
   {
    "seccion": "Literatura chilena",
@@ -224,7 +272,9 @@
    "foto": "https://imagenes.elpais.com/resizer/v2/KQXDIOVP2NGLRLAGG6TAFSIZ24.jpg?auth=f43df647fbe096c9ebd53593b5a26d5d6a376d4a151daa5679d12f232a4ebea8",
    "medio": "El País",
    "medios": 1,
-   "autor": ""
+   "autor": "",
+   "resumen": "Sin una voz narrativa que nos guíe, Galo Ghigliotto construye y destruye en la Patagonia un museo imaginado que abruma, emociona y escandaliza sobre el horror en Sudamérica",
+   "firma": "Carlos Zanón"
   },
   {
    "seccion": "Literatura chilena",
@@ -234,7 +284,9 @@
    "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/victor-ilich-ruiz.jpg",
    "medio": "Cine y Literatura",
    "medios": 1,
-   "autor": ""
+   "autor": "",
+   "resumen": "Esta obra de verdadera «antipoesía» —el duodécimo libro publicado por el escritor y juez Víctor Ilich— es heredera de nuestro centenario Nicanor Parra, siempre presente: tiene mucha vida y nos... La entrada [Crónica] «Disparates»: Que mis actos hablen por mí se publicó primero en Cine y Literatura .",
+   "firma": ""
   },
   {
    "seccion": "Columna de opinión",
@@ -244,7 +296,9 @@
    "foto": "https://www.cineyliteratura.cl/wp-content/uploads/2026/12/Martin-Rivas-4-Foto_A.-Diaz-scaled.jpg",
    "medio": "Cine y Literatura",
    "medios": 1,
-   "autor": ""
+   "autor": "",
+   "resumen": "Pese a que solo tuvo cuatro funciones en la Sala Arrau del Municipal de Santiago, esta adaptación escénica de la realista novela del escritor nacional del siglo XIX, Alberto Blest... La entrada [Crítica] «Martín Rivas»: Teatro chileno de primer nivel artístico se publicó primero en Cine y…",
+   "firma": ""
   },
   {
    "seccion": "Literatura latinoamericana",
@@ -254,27 +308,33 @@
    "foto": "https://imagenes.elpais.com/resizer/v2/MZCZPWQWOZDIXPRDCAALJVAEYE.jpg?auth=93135281cfaac21e114f50de5c9bdc4f9f9eccdd0fe2279e89474ebdc80dfe15",
    "medio": "El País",
    "medios": 1,
-   "autor": ""
+   "autor": "",
+   "resumen": "El periodista y escritor reconstruye en su nueva novela los años más oscuros del régimen de Alberto Fujimori y reflexiona sobre la crisis política de Perú",
+   "firma": "Juan Cruz Ruiz"
   },
   {
    "seccion": "Lanzamiento",
    "c": "cultura",
-   "titulo": "“Los Desqueridos”: Paula Gaensly presenta un poemario sobre los padres que no amaron a sus hijas - Pressenza",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa24xelU1eVhjelUweDd0Q1Q2Smo5ZzVUMlhRTjVwTUR1QzF2bHU5T2E0Ny1QYzNONkl2eVJKRi1vMGYzNVJEdklGWTBNZF9hWEJRb1NOdlZ2aEJ4UUJhSkhKVEc0eGFfdTRzZW1SYjZOZXBtcEhsOXNXMFNjLTZ1VEpfUlFyZTRGOTV6VGNxd3JiMGh6anNaQXNlR25mbGdGMDJGN0Etb0ZjYkVTTC03bEJwWC1GWjhZcG5nR3dJT0ZhejFzN2p5X21zWQ?oc=5",
+   "titulo": "Isabel Allende: premio Planeta 2026 por su nueva novela",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalVFUUx2bnlUUnNjZ2VrUzk4ak41d0NfdHJzeTZMUF9VOWlKV3I3S2hKYlkwZlNXSFhHVnVScmhzaGI3cXJNcTd0a0JmQnZLYlhKR3pUblcyNkFKZXFnVXFCaFFhY0dsU1FDWGhVMFJlc1YyOXdkZ0JEUWFxM2RGUUhqNlk5T2QtSUpqWC00N05jVmNQX2FOVDk0ZTB4cnhpM1dZWW1MYw?oc=5",
    "foto": "",
-   "medio": "International Press Agency",
+   "medio": "Enfoque Digital TV",
    "medios": 1,
-   "autor": ""
+   "autor": "",
+   "resumen": "",
+   "firma": ""
   },
   {
    "seccion": "Literatura",
    "c": "cultura",
-   "titulo": "INJUV presenta libro de la 11ª Encuesta Nacional de Juventud",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFJVZ3pEUUxaZm0tQnRGcHQxTmhFNWhxV25JcVJEOXFPeWRwb1RUbFFpUkp4RU51UlgtcU9vUlBJZWhkTzBSYTRjRFdSQVhOYmdjVTlMLWdZMU1LUmJHTjVINGNGT2dpNVJFODJUUnNrcWVnRU4xRldSZ2hVWlppR1BOVzc4cTVKREVJRFFFYVFRejE0dFVrc3I0T3NuSm8?oc=5",
+   "titulo": "Día del Escritor y la Escritora: del origen a los desafíos actuales",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0pLN1lNLTF5WWF4dHAwSWttMVNmSmR1MGNzanExQjJ1cXd4cHBLZUpKRThmeXExWTlYZi1DRnpCZzcwX3gzeU9PbVl6bG9pUHVfRXY5LWMwS1VvSFJ6dlhTTWJ5N1k0R2RiTWZWVnhUN0pablh3U1MwOGZDVE91bUQ2eHJMV2ZzVXNVWTM4Y1k2LXlrTGpVWm1XQTZORlVYNkU5M1JIMU55YUlnamfSAbMBQVVfeXFMTi1STm1HbzJIZ3k2ZEpwbGdSWFJ5dDZBSzVDV1NpOGlXaVlPZGl1Tnp0YTdkWE1YRXVHYzFLV0lySzFqMnE3WlE0cjVhWGJIbGpKVzB0RG9VaVJSZTc5NFVacnNSaEticUUzS0R2NGVVSzhMcURNbFllX1M3UWJGY3pQMGx1YlNBcHNrY1ZRWk5EdGN4Wi14SkJlTzZCdmZodEJpcXZOdUJXVGtzVHpSR2dFWW8?oc=5",
    "foto": "",
-   "medio": "Diario El Heraldo · Linares Chile",
+   "medio": "TVN",
    "medios": 1,
-   "autor": ""
+   "autor": "",
+   "resumen": "",
+   "firma": ""
   }
  ]
 }
